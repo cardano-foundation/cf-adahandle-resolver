@@ -36,9 +36,12 @@ Boot 4 defaults to Jackson 3, which ignores those annotations.
   as ISO-8601 text instead of epoch seconds.
 - Jackson 2 support is deprecated in Spring Boot 4. When Yaci Store moves its models to Jackson 3, remove
   `Jackson2WebMvc` from `WebConfig`.
-- When Yaci Store reports `UNKNOWN` again for a sync that was never started, remove `IndexerOffHealth`.
+- When Yaci Store reports `UNKNOWN` again for a sync that was never started
+  ([bloxbean/yaci-store#1517](https://github.com/bloxbean/yaci-store/issues/1517)), remove `IndexerOffHealth`.
 
 ## References
 
 - [ADR 7](0007-yaci-store-2-and-resync.md): Yaci Store 2.x, and a full resync for 1.0.0
+- [bloxbean/yaci-store#1517](https://github.com/bloxbean/yaci-store/issues/1517): `nodeHealth` and `nodeSync` report
+  `DOWN` on an instance that does not sync (3.0.0-beta6 regression)
 - [Spring Boot 4.0 migration guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)
