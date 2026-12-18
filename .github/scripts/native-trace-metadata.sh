@@ -3,6 +3,9 @@
 # JVM (in AOT mode, as the native image runs it) with the native-image agent:
 #   1. API only (H2, indexer off), hitting every endpoint;
 #   2. a short mainnet sync (H2), covering yaci networking, block parsing and the handle processor.
+# Both run on H2. PostgreSQL, rollbacks, later eras and other networks are not traced here: trace them by running the
+# AOT-processed jar with -Dspring.aot.enabled=true -agentlib:native-image-agent=config-output-dir=<dir> against them, and
+# merge the result the same way.
 # The trace is merged into the existing file: entries are added, none are removed, because a short trace does not
 # reach every code path (other eras, other networks) that earlier traces recorded. Types that no longer exist are
 # ignored by native-image.
@@ -49,7 +52,9 @@ SPRING_ACTIVE_PROFILES=mainnet,h2,disable-indexer DB_URL=jdbc:h2:mem:trace PORT=
 for path in /apidocs /apidocs.yaml /apidocs/swagger-config /swagger-ui.html /swagger-ui/index.html \
     /swagger-ui/swagger-initializer.js /swagger-ui/swagger-ui-bundle.js \
     '/api/v1/addresses/by-ada-handle/$nobody' /api/v1/ada-handles/by-stake-address/stake1nobody \
-    /api/v1/ada-handles/by-payment-address/addr1nobody /api/v1/sync/status /api/v1/genesis /nonexistent; do
+    /api/v1/ada-handles/by-payment-address/addr1nobody /api/v1/sync/status /api/v1/genesis /nonexistent \
+    /actuator/health /actuator/health/liveness /actuator/health/readiness /actuator/health/startup /actuator/info \
+    /actuator/metrics /actuator/metrics/jvm.memory.used /actuator/prometheus; do
   curl -sL -o /dev/null "http://localhost:$PORT$path"
 done
 stop
