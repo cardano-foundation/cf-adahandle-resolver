@@ -19,6 +19,9 @@ import java.util.List;
  * <p>
  * Decided from the property at startup, not with {@code @Profile}: a native image fixes profile conditions at build
  * time.
+ * <p>
+ * Remove once a Yaci Store release reports {@code UNKNOWN} again for a sync that was never started
+ * (bloxbean/yaci-store#1517).
  */
 @Component
 @RequiredArgsConstructor
