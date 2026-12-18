@@ -79,9 +79,9 @@ case "$MODE" in
     expect_status /apidocs 200
     expect_status '/api/v1/addresses/by-ada-handle/$nobody' 404
     # yaci-store-core and yaci-store-utxo both ship db/store/postgresql, plus ours: all of them must run, and ours
-    # last. Yaci Store 3.0.0-beta5 has 4: V0_000_1, V0_000_2 (core), V0_200_1, V0_200_2 (utxo). Update the count
+    # last. Yaci Store 3.0.0-beta6-rc1 has 6: V0_000_1..3 (core), V0_200_1..3 (utxo). Update the count
     # when a Yaci Store upgrade adds one.
-    yaci_store_migrations=4
+    yaci_store_migrations=6
     ours=(src/main/resources/db/migration/adahandle/V*__*.sql)
     latest=$(printf '%s\n' "${ours[@]##*/V}" | cut -d_ -f1 | sort -n | tail -1)
     expected="Successfully applied $((yaci_store_migrations + ${#ours[@]})) migrations to schema \"public\", now at version v$latest\b"
