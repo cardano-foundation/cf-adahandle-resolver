@@ -24,6 +24,10 @@ Boot 4 defaults to Jackson 3, which ignores those annotations.
 - API-only replicas keep reporting `nodeHealth` and `nodeSync` as `UNKNOWN`. Yaci Store 3.0.0-beta6 reports `DOWN`
   when the sync was never started, which would fail every probe of a `disable-indexer` instance; `IndexerOffHealth`
   swaps the two indicators when `store.sync-auto-start=false`.
+- API-only replicas don't sync in the native image either. Yaci Store leaves out its sync starter only with a bean
+  condition on `store.sync-auto-start`, which Spring AOT evaluates at build time, so a `disable-indexer` native image
+  synced anyway (Spring Boot 3.5 and 3.0.0-beta5 too). `SyncAutoStartGuard` checks the property at runtime, and the
+  native smoke test checks that the sync doesn't start.
 - Drop the version overrides that Spring Boot 3.5 needed (Tomcat, Jackson, Netty, PostgreSQL driver, Mockito, Lombok,
   native build tools): Spring Boot 4.2 manages these versions or newer ones.
 
@@ -38,10 +42,14 @@ Boot 4 defaults to Jackson 3, which ignores those annotations.
   `Jackson2WebMvc` from `WebConfig`.
 - When Yaci Store reports `UNKNOWN` again for a sync that was never started
   ([bloxbean/yaci-store#1517](https://github.com/bloxbean/yaci-store/issues/1517)), remove `IndexerOffHealth`.
+- When a Yaci Store release checks `store.sync-auto-start` at runtime
+  ([bloxbean/yaci-store#1516](https://github.com/bloxbean/yaci-store/pull/1516)), remove `SyncAutoStartGuard`.
 
 ## References
 
 - [ADR 7](0007-yaci-store-2-and-resync.md): Yaci Store 2.x, and a full resync for 1.0.0
 - [bloxbean/yaci-store#1517](https://github.com/bloxbean/yaci-store/issues/1517): `nodeHealth` and `nodeSync` report
   `DOWN` on an instance that does not sync (3.0.0-beta6 regression)
+- [bloxbean/yaci-store#1516](https://github.com/bloxbean/yaci-store/pull/1516): `store.sync-auto-start` and
+  `store.read-only-mode` at runtime under Spring AOT
 - [Spring Boot 4.0 migration guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)
