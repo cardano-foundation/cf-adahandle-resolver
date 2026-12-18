@@ -749,6 +749,18 @@
           "parameterTypes": [
             "boolean"
           ]
+        },
+        {
+          "name": "getCursorByBlockHash",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "rollback",
+          "parameterTypes": [
+            "long"
+          ]
         }
       ],
       "type": "com.bloxbean.cardano.yaci.store.core.service.CursorServiceImpl"
@@ -861,6 +873,10 @@
         {
           "name": "reset",
           "parameterTypes": []
+        },
+        {
+          "name": "processBlocksInParallel",
+          "parameterTypes": []
         }
       ],
       "type": "com.bloxbean.cardano.yaci.store.core.service.publisher.ShelleyBlockEventPublisher"
@@ -925,6 +941,13 @@
           "parameterTypes": [
             "long",
             "com.bloxbean.cardano.yaci.store.common.domain.Cursor"
+          ]
+        },
+        {
+          "name": "deleteBySlotGreaterThan",
+          "parameterTypes": [
+            "long",
+            "long"
           ]
         }
       ],
@@ -1448,6 +1471,12 @@
           "name": "handleTransactionEvent",
           "parameterTypes": [
             "com.bloxbean.cardano.yaci.store.events.TransactionEvent"
+          ]
+        },
+        {
+          "name": "handleGovernanceEvent",
+          "parameterTypes": [
+            "com.bloxbean.cardano.yaci.store.events.GovernanceEvent"
           ]
         }
       ],
@@ -5661,6 +5690,14 @@
       "type": "java.nio.file.Path"
     },
     {
+      "methods": [
+        {
+          "name": "doPrivileged",
+          "parameterTypes": [
+            "java.security.PrivilegedExceptionAction"
+          ]
+        }
+      ],
       "type": "java.security.AccessController"
     },
     {
@@ -5685,6 +5722,12 @@
           "name": "prepareStatement",
           "parameterTypes": [
             "java.lang.String"
+          ]
+        },
+        {
+          "name": "isValid",
+          "parameterTypes": [
+            "int"
           ]
         }
       ],
@@ -9994,6 +10037,12 @@
       "type": "org.mapstruct.Mapper"
     },
     {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
       "type": "org.postgresql.Driver"
     },
     {
@@ -16069,6 +16118,13 @@
           "parameterTypes": [
             "java.lang.Long"
           ]
+        },
+        {
+          "name": "deleteByIdAndSlotGreaterThan",
+          "parameterTypes": [
+            "java.lang.Long",
+            "java.lang.Long"
+          ]
         }
       ],
       "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.CursorRepositoryImpl__AotRepository"
@@ -16199,6 +16255,14 @@
       "type": "com.bloxbean.cardano.yaci.store.utxo.jooq.tables.records.AddressUtxoUnspentRecord"
     },
     {
+      "methods": [
+        {
+          "name": "handlePreBlockSync",
+          "parameterTypes": [
+            "com.bloxbean.cardano.yaci.store.events.internal.PreBlockSyncEvent"
+          ]
+        }
+      ],
       "type": "com.bloxbean.cardano.yaci.store.utxo.storage.impl.UnspentUtxoTable"
     },
     {
@@ -19469,6 +19533,20 @@
       "type": "org.springframework.boot.health.actuate.endpoint.AdditionalHealthEndpointPath"
     },
     {
+      "methods": [
+        {
+          "name": "getComponents",
+          "parameterTypes": []
+        },
+        {
+          "name": "getDetails",
+          "parameterTypes": []
+        },
+        {
+          "name": "getStatus",
+          "parameterTypes": []
+        }
+      ],
       "type": "org.springframework.boot.health.actuate.endpoint.CompositeHealthDescriptor"
     },
     {
@@ -19499,6 +19577,17 @@
       "type": "org.springframework.boot.health.actuate.endpoint.HealthEndpointSupport$Result"
     },
     {
+      "methods": [
+        {
+          "name": "health",
+          "parameterTypes": [
+            "org.springframework.boot.actuate.endpoint.ApiVersion",
+            "org.springframework.boot.actuate.endpoint.web.WebServerNamespace",
+            "org.springframework.boot.actuate.endpoint.SecurityContext",
+            "java.lang.String[]"
+          ]
+        }
+      ],
       "type": "org.springframework.boot.health.actuate.endpoint.HealthEndpointWebExtension"
     },
     {
@@ -19668,6 +19757,16 @@
       "type": "org.springframework.boot.health.contributor.ReactiveHealthContributors$Entry"
     },
     {
+      "methods": [
+        {
+          "name": "getCode",
+          "parameterTypes": []
+        },
+        {
+          "name": "getDescription",
+          "parameterTypes": []
+        }
+      ],
       "type": "org.springframework.boot.health.contributor.Status"
     },
     {
@@ -20004,6 +20103,12 @@
         },
         {
           "name": "setUsername",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "setDriverClassName",
           "parameterTypes": [
             "java.lang.String"
           ]
@@ -20801,6 +20906,15 @@
       "type": "org.springframework.boot.webmvc.actuate.endpoint.web.AbstractWebMvcEndpointHandlerMapping$LinksHandler"
     },
     {
+      "methods": [
+        {
+          "name": "handle",
+          "parameterTypes": [
+            "jakarta.servlet.http.HttpServletRequest",
+            "java.util.Map"
+          ]
+        }
+      ],
       "type": "org.springframework.boot.webmvc.actuate.endpoint.web.AbstractWebMvcEndpointHandlerMapping$OperationHandler"
     },
     {
@@ -21711,6 +21825,161 @@
           ]
         }
       }
+    },
+    {
+      "type": "com.google.common.collect.Range"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "com.sun.crypto.provider.HmacCore$HmacSHA256"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "com.sun.crypto.provider.PBKDF2Core$HmacSHA1"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "com.sun.crypto.provider.PBKDF2Core$HmacSHA224"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "com.sun.crypto.provider.PBKDF2Core$HmacSHA256"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "com.sun.crypto.provider.PBKDF2Core$HmacSHA384"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "com.sun.crypto.provider.PBKDF2Core$HmacSHA512"
+    },
+    {
+      "methods": [
+        {
+          "name": "checkPermission",
+          "parameterTypes": [
+            "java.security.Permission"
+          ]
+        }
+      ],
+      "type": "java.lang.SecurityManager"
+    },
+    {
+      "type": "java.util.Collections$UnmodifiableMap"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.hibernate.dialect.type.PostgreSQLInetJdbcType"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.hibernate.dialect.type.PostgreSQLIntervalSecondJdbcType"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.hibernate.dialect.type.PostgreSQLJsonArrayPGObjectJsonbJdbcTypeConstructor"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.hibernate.dialect.type.PostgreSQLJsonPGObjectJsonbType"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.hibernate.dialect.type.PostgreSQLStructPGObjectJdbcType"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ],
+      "type": "org.hibernate.engine.jdbc.env.internal.LobCreationLogging_$logger"
+    },
+    {
+      "type": "org.postgresql.core.QueryExecutorCloseAction"
+    },
+    {
+      "type": "org.postgresql.jdbc.PgStatement"
+    },
+    {
+      "type": "org.postgresql.util.PGobject"
+    },
+    {
+      "type": "org.springframework.boot.actuate.endpoint.OperationResponseBody"
+    },
+    {
+      "methods": [
+        {
+          "name": "getDetails",
+          "parameterTypes": []
+        },
+        {
+          "name": "getStatus",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.health.actuate.endpoint.IndicatedHealthDescriptor"
+    },
+    {
+      "type": "org.springframework.boot.web.server.context.WebServerApplicationContext"
     }
   ],
   "resources": [
@@ -24665,6 +24934,88 @@
     },
     {
       "bundle": "org.apache.tomcat.util.collections.LocalStrings"
+    },
+    {
+      "glob": "application-postgres.properties"
+    },
+    {
+      "glob": "application-postgres.xml"
+    },
+    {
+      "glob": "application-postgres.yaml"
+    },
+    {
+      "glob": "application-postgres.yml"
+    },
+    {
+      "glob": "application-preprod.properties"
+    },
+    {
+      "glob": "application-preprod.xml"
+    },
+    {
+      "glob": "application-preprod.yaml"
+    },
+    {
+      "glob": "application-preprod.yml"
+    },
+    {
+      "glob": "config/application-postgres.properties"
+    },
+    {
+      "glob": "config/application-postgres.xml"
+    },
+    {
+      "glob": "config/application-postgres.yaml"
+    },
+    {
+      "glob": "config/application-postgres.yml"
+    },
+    {
+      "glob": "config/application-preprod.properties"
+    },
+    {
+      "glob": "config/application-preprod.xml"
+    },
+    {
+      "glob": "config/application-preprod.yaml"
+    },
+    {
+      "glob": "config/application-preprod.yml"
+    },
+    {
+      "glob": "db/store/postgresql"
+    },
+    {
+      "glob": "db/store/postgresql/V0_000_1__init.sql"
+    },
+    {
+      "glob": "db/store/postgresql/V0_000_2__error_table.sql"
+    },
+    {
+      "glob": "db/store/postgresql/V0_000_3__store_state.sql"
+    },
+    {
+      "glob": "db/store/postgresql/V0_200_1__init.sql"
+    },
+    {
+      "glob": "db/store/postgresql/V0_200_2__add_tx_index_to_address_utxo.sql"
+    },
+    {
+      "glob": "db/store/postgresql/V0_200_3__address_utxo_unspent.sql"
+    },
+    {
+      "glob": "org/postgresql/driverconfig.properties"
+    },
+    {
+      "glob": "store/networks/preprod/byron-genesis.json"
+    },
+    {
+      "glob": "store/networks/preprod/shelley-genesis.json"
+    },
+    {
+      "glob": "jdk/internal/icu/impl/data/icudt76b/nfkc.nrm",
+      "module": "java.base"
     }
   ]
 }
