@@ -626,6 +626,61 @@
             "com.bloxbean.cardano.yaci.core.protocol.chainsync.messages.Point",
             "com.bloxbean.cardano.yaci.core.protocol.chainsync.messages.Point"
           ]
+        },
+        {
+          "name": "awaitCommitsOfOldSessions",
+          "parameterTypes": []
+        },
+        {
+          "name": "clearError",
+          "parameterTypes": []
+        },
+        {
+          "name": "getLastKeepAliveResponseCookie",
+          "parameterTypes": []
+        },
+        {
+          "name": "getLastKeepAliveResponseTime",
+          "parameterTypes": []
+        },
+        {
+          "name": "getLastReceivedBlockTime",
+          "parameterTypes": []
+        },
+        {
+          "name": "getLastSessionStartTime",
+          "parameterTypes": []
+        },
+        {
+          "name": "isError",
+          "parameterTypes": []
+        },
+        {
+          "name": "isRunning",
+          "parameterTypes": []
+        },
+        {
+          "name": "isScheduledToStop",
+          "parameterTypes": []
+        },
+        {
+          "name": "isStarting",
+          "parameterTypes": []
+        },
+        {
+          "name": "setStarting",
+          "parameterTypes": [
+            "boolean"
+          ]
+        },
+        {
+          "name": "startFetchWithTimeout",
+          "parameterTypes": [
+            "com.bloxbean.cardano.yaci.core.protocol.chainsync.messages.Point",
+            "com.bloxbean.cardano.yaci.core.protocol.chainsync.messages.Point",
+            "java.lang.Long",
+            "long"
+          ]
         }
       ],
       "type": "com.bloxbean.cardano.yaci.store.core.service.BlockFetchService"
@@ -1552,6 +1607,22 @@
           "parameterTypes": [
             "boolean"
           ]
+        },
+        {
+          "name": "getPlugins",
+          "parameterTypes": []
+        },
+        {
+          "name": "setBlockReceiveDelaySeconds",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "setPlugins",
+          "parameterTypes": [
+            "com.bloxbean.cardano.yaci.store.starter.core.YaciStoreProperties$Plugins"
+          ]
         }
       ],
       "type": "com.bloxbean.cardano.yaci.store.starter.core.YaciStoreProperties"
@@ -1607,6 +1678,20 @@
       "type": "com.bloxbean.cardano.yaci.store.starter.core.YaciStoreProperties$Metrics"
     },
     {
+      "methods": [
+        {
+          "name": "setApiEnabled",
+          "parameterTypes": [
+            "boolean"
+          ]
+        },
+        {
+          "name": "setEnabled",
+          "parameterTypes": [
+            "boolean"
+          ]
+        }
+      ],
       "type": "com.bloxbean.cardano.yaci.store.starter.core.YaciStoreProperties$Plugins"
     },
     {
@@ -3317,6 +3402,41 @@
       "type": "io.swagger.v3.oas.annotations.tags.Tags"
     },
     {
+      "fields": [
+        {
+          "name": "callbacks"
+        },
+        {
+          "name": "examples"
+        },
+        {
+          "name": "extensions"
+        },
+        {
+          "name": "headers"
+        },
+        {
+          "name": "links"
+        },
+        {
+          "name": "parameters"
+        },
+        {
+          "name": "pathItems"
+        },
+        {
+          "name": "requestBodies"
+        },
+        {
+          "name": "responses"
+        },
+        {
+          "name": "schemas"
+        },
+        {
+          "name": "securitySchemes"
+        }
+      ],
       "methods": [
         {
           "name": "<init>",
@@ -3373,6 +3493,44 @@
       "type": "io.swagger.v3.oas.models.ExternalDocumentation"
     },
     {
+      "fields": [
+        {
+          "name": "components"
+        },
+        {
+          "name": "extensions"
+        },
+        {
+          "name": "externalDocs"
+        },
+        {
+          "name": "info"
+        },
+        {
+          "name": "jsonSchemaDialect"
+        },
+        {
+          "name": "openapi"
+        },
+        {
+          "name": "paths"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "servers"
+        },
+        {
+          "name": "specVersion"
+        },
+        {
+          "name": "tags"
+        },
+        {
+          "name": "webhooks"
+        }
+      ],
       "methods": [
         {
           "name": "<init>",
@@ -3568,6 +3726,11 @@
       "type": "io.swagger.v3.oas.models.PathItem"
     },
     {
+      "fields": [
+        {
+          "name": "extensions"
+        }
+      ],
       "methods": [
         {
           "name": "<init>",
@@ -3583,15 +3746,101 @@
       "type": "io.swagger.v3.oas.models.callbacks.Callback"
     },
     {
+      "methods": [
+        {
+          "name": "get$ref",
+          "parameterTypes": []
+        },
+        {
+          "name": "getDescription",
+          "parameterTypes": []
+        },
+        {
+          "name": "getExtensions",
+          "parameterTypes": []
+        },
+        {
+          "name": "getExternalValue",
+          "parameterTypes": []
+        },
+        {
+          "name": "getSummary",
+          "parameterTypes": []
+        },
+        {
+          "name": "getValue",
+          "parameterTypes": []
+        }
+      ],
       "type": "io.swagger.v3.oas.models.examples.Example"
     },
     {
+      "methods": [
+        {
+          "name": "get$ref",
+          "parameterTypes": []
+        },
+        {
+          "name": "getContent",
+          "parameterTypes": []
+        },
+        {
+          "name": "getDeprecated",
+          "parameterTypes": []
+        },
+        {
+          "name": "getDescription",
+          "parameterTypes": []
+        },
+        {
+          "name": "getExample",
+          "parameterTypes": []
+        },
+        {
+          "name": "getExamples",
+          "parameterTypes": []
+        },
+        {
+          "name": "getExplode",
+          "parameterTypes": []
+        },
+        {
+          "name": "getExtensions",
+          "parameterTypes": []
+        },
+        {
+          "name": "getRequired",
+          "parameterTypes": []
+        },
+        {
+          "name": "getSchema",
+          "parameterTypes": []
+        },
+        {
+          "name": "getStyle",
+          "parameterTypes": []
+        }
+      ],
       "type": "io.swagger.v3.oas.models.headers.Header"
     },
     {
       "type": "io.swagger.v3.oas.models.headers.Header$StyleEnum"
     },
     {
+      "fields": [
+        {
+          "name": "email"
+        },
+        {
+          "name": "extensions"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "url"
+        }
+      ],
       "methods": [
         {
           "name": "<init>",
@@ -3629,6 +3878,32 @@
       "type": "io.swagger.v3.oas.models.info.Contact"
     },
     {
+      "fields": [
+        {
+          "name": "contact"
+        },
+        {
+          "name": "description"
+        },
+        {
+          "name": "extensions"
+        },
+        {
+          "name": "license"
+        },
+        {
+          "name": "summary"
+        },
+        {
+          "name": "termsOfService"
+        },
+        {
+          "name": "title"
+        },
+        {
+          "name": "version"
+        }
+      ],
       "methods": [
         {
           "name": "<init>",
@@ -3700,6 +3975,20 @@
       "type": "io.swagger.v3.oas.models.info.Info"
     },
     {
+      "fields": [
+        {
+          "name": "extensions"
+        },
+        {
+          "name": "identifier"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "url"
+        }
+      ],
       "methods": [
         {
           "name": "<init>",
@@ -4196,6 +4485,20 @@
       "type": "io.swagger.v3.oas.models.security.SecurityScheme$Type"
     },
     {
+      "fields": [
+        {
+          "name": "description"
+        },
+        {
+          "name": "extensions"
+        },
+        {
+          "name": "url"
+        },
+        {
+          "name": "variables"
+        }
+      ],
       "methods": [
         {
           "name": "<init>",
@@ -4299,6 +4602,12 @@
       "type": "jakarta.persistence.CacheStoreMode"
     },
     {
+      "methods": [
+        {
+          "name": "check",
+          "parameterTypes": []
+        }
+      ],
       "type": "jakarta.persistence.Column"
     },
     {
@@ -4409,6 +4718,20 @@
       "type": "jakarta.persistence.SynchronizationType"
     },
     {
+      "methods": [
+        {
+          "name": "check",
+          "parameterTypes": []
+        },
+        {
+          "name": "indexes",
+          "parameterTypes": []
+        },
+        {
+          "name": "uniqueConstraints",
+          "parameterTypes": []
+        }
+      ],
       "type": "jakarta.persistence.Table"
     },
     {
@@ -4977,6 +5300,29 @@
       "type": "java.lang.constant.ConstantDesc[]"
     },
     {
+      "methods": [
+        {
+          "name": "byteArrayViewVarHandle",
+          "parameterTypes": [
+            "java.lang.Class",
+            "java.nio.ByteOrder"
+          ]
+        },
+        {
+          "name": "byteBufferViewVarHandle",
+          "parameterTypes": [
+            "java.lang.Class",
+            "java.nio.ByteOrder"
+          ]
+        },
+        {
+          "name": "privateLookupIn",
+          "parameterTypes": [
+            "java.lang.Class",
+            "java.lang.invoke.MethodHandles$Lookup"
+          ]
+        }
+      ],
       "type": "java.lang.invoke.MethodHandles"
     },
     {
@@ -4994,6 +5340,14 @@
         {
           "name": "lookupModes",
           "parameterTypes": []
+        },
+        {
+          "name": "findVarHandle",
+          "parameterTypes": [
+            "java.lang.Class",
+            "java.lang.String",
+            "java.lang.Class"
+          ]
         }
       ],
       "type": "java.lang.invoke.MethodHandles$Lookup"
@@ -5253,6 +5607,39 @@
       "type": "java.nio.Buffer"
     },
     {
+      "methods": [
+        {
+          "name": "alignedSlice",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "put",
+          "parameterTypes": [
+            "int",
+            "java.nio.ByteBuffer",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "put",
+          "parameterTypes": [
+            "int",
+            "byte[]",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "slice",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        }
+      ],
       "type": "java.nio.ByteBuffer"
     },
     {
@@ -6681,6 +7068,9 @@
         },
         {
           "name": "stakeAddress"
+        },
+        {
+          "name": "burned"
         }
       ],
       "methods": [
@@ -6780,6 +7170,18 @@
           "name": "processAdaHandle",
           "parameterTypes": [
             "com.bloxbean.cardano.yaci.store.utxo.domain.AddressUtxoEvent"
+          ]
+        },
+        {
+          "name": "processBurns",
+          "parameterTypes": [
+            "com.bloxbean.cardano.yaci.store.events.MintBurnEvent"
+          ]
+        },
+        {
+          "name": "processMints",
+          "parameterTypes": [
+            "com.bloxbean.cardano.yaci.store.events.MintBurnEvent"
           ]
         }
       ],
@@ -7416,6 +7818,12 @@
           "parameterTypes": [
             "java.lang.Object"
           ]
+        },
+        {
+          "name": "unwrap",
+          "parameterTypes": [
+            "java.lang.Class"
+          ]
         }
       ],
       "type": "org.hibernate.Session"
@@ -7437,6 +7845,10 @@
         },
         {
           "name": "getCriteriaBuilder",
+          "parameterTypes": []
+        },
+        {
+          "name": "createEntityManager",
           "parameterTypes": []
         }
       ],
@@ -7487,6 +7899,12 @@
       "type": "org.hibernate.annotations.Parameter"
     },
     {
+      "methods": [
+        {
+          "name": "parameters",
+          "parameterTypes": []
+        }
+      ],
       "type": "org.hibernate.annotations.Type"
     },
     {
@@ -7824,6 +8242,9 @@
         },
         {
           "name": "UPDATE"
+        },
+        {
+          "name": "PRE_FLUSH"
         }
       ],
       "type": "org.hibernate.event.spi.EventType"
@@ -7918,6 +8339,20 @@
           "parameterTypes": [
             "org.hibernate.annotations.UpdateTimestamp",
             "java.lang.reflect.Member",
+            "org.hibernate.generator.GeneratorCreationContext"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.hibernate.annotations.CreationTimestamp",
+            "org.hibernate.generator.GeneratorCreationContext"
+          ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.hibernate.annotations.UpdateTimestamp",
             "org.hibernate.generator.GeneratorCreationContext"
           ]
         }
@@ -8170,6 +8605,12 @@
       "type": "org.hibernate.query.QueryProducer"
     },
     {
+      "methods": [
+        {
+          "name": "getSingleResultOrNull",
+          "parameterTypes": []
+        }
+      ],
       "type": "org.hibernate.query.SelectionQuery"
     },
     {
@@ -8585,6 +9026,21 @@
         },
         {
           "name": "ZONED_DATE_TIME"
+        },
+        {
+          "name": "SPARSE_VECTOR_FLOAT32"
+        },
+        {
+          "name": "SPARSE_VECTOR_FLOAT64"
+        },
+        {
+          "name": "SPARSE_VECTOR_INT8"
+        },
+        {
+          "name": "VECTOR_BINARY"
+        },
+        {
+          "name": "VECTOR_FLOAT16"
         }
       ],
       "type": "org.hibernate.type.SqlTypes"
@@ -9777,6 +10233,16 @@
         },
         {
           "name": "setPathsToMatch",
+          "parameterTypes": [
+            "java.util.List"
+          ]
+        },
+        {
+          "name": "getPackagesToScan",
+          "parameterTypes": []
+        },
+        {
+          "name": "setPackagesToScan",
           "parameterTypes": [
             "java.util.List"
           ]
@@ -11888,6 +12354,13 @@
             "org.springframework.boot.logging.DeferredLogFactory",
             "org.springframework.boot.ConfigurableBootstrapContext"
           ]
+        },
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.springframework.boot.logging.DeferredLogFactory",
+            "org.springframework.boot.bootstrap.ConfigurableBootstrapContext"
+          ]
         }
       ],
       "type": "org.springframework.boot.context.config.ConfigDataEnvironmentPostProcessor"
@@ -12261,6 +12734,12 @@
       "type": "org.springframework.boot.loader.net.protocol.jar.Handler"
     },
     {
+      "methods": [
+        {
+          "name": "clearCache",
+          "parameterTypes": []
+        }
+      ],
       "type": "org.springframework.boot.loader.net.protocol.jar.JarUrlClassLoader"
     },
     {
@@ -12995,6 +13474,18 @@
           "parameterTypes": [
             "org.springframework.data.mapping.context.MappingContext"
           ]
+        },
+        {
+          "name": "setQueryEnhancerSelector",
+          "parameterTypes": [
+            "java.lang.Class"
+          ]
+        },
+        {
+          "name": "setValidateQueries",
+          "parameterTypes": [
+            "boolean"
+          ]
         }
       ],
       "type": "org.springframework.data.jpa.repository.support.JpaRepositoryFactoryBean"
@@ -13027,6 +13518,18 @@
           "name": "saveAll",
           "parameterTypes": [
             "java.lang.Iterable"
+          ]
+        },
+        {
+          "name": "deleteAllById",
+          "parameterTypes": [
+            "java.lang.Iterable"
+          ]
+        },
+        {
+          "name": "saveAndFlush",
+          "parameterTypes": [
+            "java.lang.Object"
           ]
         }
       ],
@@ -13167,6 +13670,12 @@
           "name": "setRepositoryFragments",
           "parameterTypes": [
             "org.springframework.data.repository.core.support.RepositoryComposition$RepositoryFragments"
+          ]
+        },
+        {
+          "name": "setRepositoryFragmentsFunction",
+          "parameterTypes": [
+            "org.springframework.data.repository.core.support.RepositoryFactoryBeanSupport$RepositoryFragmentsFunction"
           ]
         }
       ],
@@ -15362,6 +15871,5843 @@
           "declaringClass": "org.springframework.boot.autoconfigure.jdbc.metadata.DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration",
           "interfaces": [
             "org.springframework.boot.jdbc.metadata.DataSourcePoolMetadataProvider"
+          ]
+        }
+      }
+    },
+    {
+      "type": "com.arjuna.ats.jta.TransactionManager"
+    },
+    {
+      "type": "com.atomikos.icatch.jta.UserTransactionManager"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.core.model.byron.ByronBlockHead"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.core.model.byron.ByronEbHead"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.core.protocol.handshake.messages.VersionTable"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.helper.BlockFetcher"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.helper.CompleteBlockAssembler"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.helper.CompleteBlockAssembler$EndorserBlockSource"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.helper.EbAnnouncementCache"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.helper.N2NChainSyncFetcher"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.helper.PeerAddress"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.helper.model.leios.EndorserBlockUnavailableEvent"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.client.epoch.DummyEpochNonceClient"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.client.epoch.EpochNonceClient"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "com.bloxbean.cardano.yaci.store.common.config.JsonColumnCloner"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "com.bloxbean.cardano.yaci.store.common.config.SpringBoot4DefaultsEnvironmentPostProcessor"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.common.domain.StoreState"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.common.model.BlockAwareEntity$BlockAwareEntityBuilder"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.common.model.package-info"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.common.service.StoreStateService"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.configuration.DatabaseStartupWait"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.configuration.SnapshotImportGuard"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.service.BlockFetchService$SessionListener"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.service.StoreStateServiceImpl"
+    },
+    {
+      "fields": [
+        {
+          "name": "CGLIB$CALLBACK_FILTER"
+        },
+        {
+          "name": "CGLIB$FACTORY_DATA"
+        }
+      ],
+      "type": "com.bloxbean.cardano.yaci.store.core.service.StoreStateServiceImpl$$SpringCGLIB$$0"
+    },
+    {
+      "methods": [
+        {
+          "name": "awaitCommitsOfOldSessions",
+          "parameterTypes": []
+        },
+        {
+          "name": "callerSession",
+          "parameterTypes": []
+        },
+        {
+          "name": "checkCaller",
+          "parameterTypes": []
+        },
+        {
+          "name": "enter",
+          "parameterTypes": [
+            "long"
+          ]
+        },
+        {
+          "name": "enterCommit",
+          "parameterTypes": [
+            "long"
+          ]
+        },
+        {
+          "name": "exit",
+          "parameterTypes": [
+            "java.lang.Long"
+          ]
+        },
+        {
+          "name": "isCallerStale",
+          "parameterTypes": []
+        },
+        {
+          "name": "isCurrent",
+          "parameterTypes": [
+            "long"
+          ]
+        },
+        {
+          "name": "newSessionReplacing",
+          "parameterTypes": [
+            "java.lang.Long"
+          ]
+        },
+        {
+          "name": "writeIfCurrent",
+          "parameterTypes": [
+            "java.lang.Runnable"
+          ]
+        }
+      ],
+      "type": "com.bloxbean.cardano.yaci.store.core.service.SyncSessionGuard"
+    },
+    {
+      "fields": [
+        {
+          "name": "CGLIB$CALLBACK_FILTER"
+        },
+        {
+          "name": "CGLIB$FACTORY_DATA"
+        }
+      ],
+      "type": "com.bloxbean.cardano.yaci.store.core.service.SyncSessionGuard$$SpringCGLIB$$0"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.service.SyncSessionTransactionFence"
+    },
+    {
+      "methods": [
+        {
+          "name": "deleteByIdAndBlockLessThan",
+          "parameterTypes": [
+            "java.lang.Long",
+            "java.lang.Long"
+          ]
+        },
+        {
+          "name": "findByIdAndBlockHash",
+          "parameterTypes": [
+            "java.lang.Long",
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "findTopByIdAndSlotBeforeOrderBySlotDesc",
+          "parameterTypes": [
+            "java.lang.Long",
+            "java.lang.Long"
+          ]
+        },
+        {
+          "name": "findTopByIdOrderBySlotDesc",
+          "parameterTypes": [
+            "java.lang.Long"
+          ]
+        }
+      ],
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.CursorRepositoryImpl__AotRepository"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.CursorRepository__BeanDefinitions$1"
+    },
+    {
+      "methods": [
+        {
+          "name": "findFirstNonByronEra",
+          "parameterTypes": []
+        }
+      ],
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.EraRepositoryImpl__AotRepository"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.EraRepository__BeanDefinitions$1"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.ErrorRepositoryImpl__AotRepository"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.ErrorRepository__BeanDefinitions$1"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.StoreStateRepository"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.StoreStateRepositoryImpl__AotRepository"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.StoreStateRepository__BeanDefinitions$1"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.model.CursorEntity$CursorEntityBuilder"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.model.CursorEntity__Accessor_bi88l9"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.model.CursorId$CursorIdBuilder"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.model.EraEntity$EraEntityBuilder"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.model.EraEntity__Accessor_yh6qbx"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.model.ErrorEntity$ErrorEntityBuilder"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.model.ErrorEntity__Accessor_3rspw9"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.model.StoreStateEntity"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.model.StoreStateEntity$HibernateInstantiator"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.model.StoreStateEntity$HibernateProxy"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.model.StoreStateEntity$StoreStateEntityBuilder"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.model.StoreStateEntity_"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.core.storage.impl.model.StoreStateEntity__Accessor_26xr1l"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.dbutils.index.service.IndexService$1Task"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.dbutils.utxo.UnspentUtxoBackfillService"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.events.internal.PreBlockSyncEvent"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.events.model.internal.BatchBlock"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.events.model.internal.BatchByronBlock"
+    },
+    {
+      "methods": [
+        {
+          "name": "init",
+          "parameterTypes": []
+        }
+      ],
+      "type": "com.bloxbean.cardano.yaci.store.plugin.impl.java.JavaStorePluginFactory"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.plugin.impl.java.PluginContext"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "com.bloxbean.cardano.yaci.store.starter.core.schema.SchemaOnlyEnvironmentPostProcessor"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.utxo.jooq.tables.daos.AddressUtxoUnspentDao"
+    },
+    {
+      "fields": [
+        {
+          "name": "CGLIB$CALLBACK_FILTER"
+        },
+        {
+          "name": "CGLIB$FACTORY_DATA"
+        }
+      ],
+      "type": "com.bloxbean.cardano.yaci.store.utxo.jooq.tables.daos.AddressUtxoUnspentDao$$SpringCGLIB$$0"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.utxo.jooq.tables.pojos.AddressUtxoUnspent"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.utxo.jooq.tables.records.AddressUtxoUnspentRecord"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.utxo.storage.impl.UnspentUtxoTable"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.utxo.storage.impl.UnspentUtxoTable$Phase"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.utxo.storage.impl.UtxoStorageImpl$PendingOutput"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.utxo.storage.impl.model.AddressEntity$AddressEntityBuilder"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.utxo.storage.impl.model.AddressEntity__Accessor_axj7no"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.utxo.storage.impl.model.AddressUtxoEntity$AddressUtxoEntityBuilder"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.utxo.storage.impl.model.AddressUtxoEntity__Accessor_vfodji"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.utxo.storage.impl.model.TxInputEntity$TxInputEntityBuilder"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.utxo.storage.impl.model.TxInputEntity__Accessor_19b8a6"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.utxo.storage.impl.model.UtxoId$UtxoIdBuilder"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.utxo.storage.impl.repository.AddressRepositoryImpl__AotRepository"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.utxo.storage.impl.repository.AddressRepository__BeanDefinitions$1"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.utxo.storage.impl.repository.TxInputRepositoryImpl__AotRepository"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.utxo.storage.impl.repository.TxInputRepository__BeanDefinitions$1"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.utxo.storage.impl.repository.UtxoRepositoryImpl__AotRepository"
+    },
+    {
+      "type": "com.bloxbean.cardano.yaci.store.utxo.storage.impl.repository.UtxoRepository__BeanDefinitions$1"
+    },
+    {
+      "type": "com.fasterxml.jackson.annotation.JsonFormat$Value"
+    },
+    {
+      "type": "com.fasterxml.jackson.annotation.JsonIgnoreProperties"
+    },
+    {
+      "type": "com.fasterxml.jackson.module.kotlin.KotlinModule"
+    },
+    {
+      "type": "com.ibm.tx.jta.TransactionManagerFactory"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "com.sun.crypto.provider.ML_KEM_Impls$KF3"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "com.sun.crypto.provider.ML_KEM_Impls$KF5"
+    },
+    {
+      "type": "com.zaxxer.hikari.HikariCredentialsProvider"
+    },
+    {
+      "type": "io.micrometer.common.KeyValue"
+    },
+    {
+      "type": "io.micrometer.common.annotation.ValueExpressionResolver"
+    },
+    {
+      "type": "io.micrometer.context.ContextSnapshotFactory"
+    },
+    {
+      "type": "io.micrometer.core.instrument.Measurement"
+    },
+    {
+      "type": "io.micrometer.core.instrument.MeterRegistry$NewMeterSupplier"
+    },
+    {
+      "type": "io.micrometer.core.instrument.Statistic"
+    },
+    {
+      "type": "io.micrometer.core.instrument.binder.jvm.ClassLoaderMetrics$Builder"
+    },
+    {
+      "type": "io.micrometer.core.instrument.binder.jvm.JvmMemoryMetrics$Builder"
+    },
+    {
+      "type": "io.micrometer.core.instrument.binder.jvm.JvmThreadMetrics$Builder"
+    },
+    {
+      "type": "io.micrometer.core.instrument.binder.system.ProcessorMetrics$Builder"
+    },
+    {
+      "type": "io.micrometer.core.instrument.composite.CompositeMeterRegistry"
+    },
+    {
+      "type": "io.micrometer.core.instrument.observation.DefaultMeterObservationHandler$Builder"
+    },
+    {
+      "type": "io.micrometer.observation.KeyValuesConvention"
+    },
+    {
+      "type": "io.micrometer.observation.ObservationConvention"
+    },
+    {
+      "type": "io.micrometer.prometheusmetrics.MeterContext"
+    },
+    {
+      "type": "io.netty.buffer.AdaptivePoolingAllocator$Magazine"
+    },
+    {
+      "type": "io.netty.buffer.AdaptivePoolingAllocator$SizeClassedChunk"
+    },
+    {
+      "type": "io.netty.channel.SingleThreadIoEventLoop"
+    },
+    {
+      "type": "io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe"
+    },
+    {
+      "type": "io.netty.channel.nio.NioIoHandler"
+    },
+    {
+      "type": "io.netty.channel.nio.NioIoHandler$DefaultNioRegistration"
+    },
+    {
+      "type": "io.netty.util.concurrent.ConcurrentSkipListIntObjMultimap"
+    },
+    {
+      "type": "io.netty.util.concurrent.ConcurrentSkipListIntObjMultimap$Index"
+    },
+    {
+      "type": "io.netty.util.concurrent.ConcurrentSkipListIntObjMultimap$Node"
+    },
+    {
+      "type": "io.netty.util.concurrent.MpscIntQueue$MpscAtomicIntegerArrayQueue"
+    },
+    {
+      "type": "io.netty.util.concurrent.SingleThreadEventExecutor$5"
+    },
+    {
+      "fields": [
+        {
+          "name": "producerLimit"
+        }
+      ],
+      "type": "io.netty.util.internal.shaded.org.jctools.queues.varhandle.BaseMpscLinkedVarHandleArrayQueueColdProducerFields"
+    },
+    {
+      "fields": [
+        {
+          "name": "consumerIndex"
+        }
+      ],
+      "type": "io.netty.util.internal.shaded.org.jctools.queues.varhandle.BaseMpscLinkedVarHandleArrayQueueConsumerFields"
+    },
+    {
+      "fields": [
+        {
+          "name": "producerIndex"
+        }
+      ],
+      "type": "io.netty.util.internal.shaded.org.jctools.queues.varhandle.BaseMpscLinkedVarHandleArrayQueueProducerFields"
+    },
+    {
+      "fields": [
+        {
+          "name": "consumerIndex"
+        }
+      ],
+      "type": "io.netty.util.internal.shaded.org.jctools.queues.varhandle.MpmcVarHandleArrayQueueConsumerIndexField"
+    },
+    {
+      "fields": [
+        {
+          "name": "producerIndex"
+        }
+      ],
+      "type": "io.netty.util.internal.shaded.org.jctools.queues.varhandle.MpmcVarHandleArrayQueueProducerIndexField"
+    },
+    {
+      "type": "io.prometheus.metrics.model.registry.MetricType"
+    },
+    {
+      "type": "io.prometheus.metrics.model.registry.PrometheusRegistry$RegistrationInfo"
+    },
+    {
+      "type": "io.prometheus.metrics.model.snapshots.Unit"
+    },
+    {
+      "type": "io.swagger.v3.core.jackson.mixin.ExampleMixin"
+    },
+    {
+      "type": "io.swagger.v3.core.util.MapperCustomizer"
+    },
+    {
+      "type": "io.swagger.v3.core.util.MapperTarget"
+    },
+    {
+      "type": "io.swagger.v3.oas.models.media.IntegerSchema"
+    },
+    {
+      "type": "io.swagger.v3.oas.models.media.StringSchema"
+    },
+    {
+      "type": "jakarta.persistence.Access"
+    },
+    {
+      "type": "jakarta.persistence.AssociationOverride"
+    },
+    {
+      "type": "jakarta.persistence.AssociationOverride[]"
+    },
+    {
+      "type": "jakarta.persistence.AssociationOverrides"
+    },
+    {
+      "type": "jakarta.persistence.AttributeConverter"
+    },
+    {
+      "type": "jakarta.persistence.AttributeOverride"
+    },
+    {
+      "type": "jakarta.persistence.AttributeOverride[]"
+    },
+    {
+      "type": "jakarta.persistence.AttributeOverrides"
+    },
+    {
+      "type": "jakarta.persistence.Basic"
+    },
+    {
+      "type": "jakarta.persistence.Cache"
+    },
+    {
+      "type": "jakarta.persistence.Cacheable"
+    },
+    {
+      "type": "jakarta.persistence.CascadeType[]"
+    },
+    {
+      "type": "jakarta.persistence.CheckConstraint"
+    },
+    {
+      "type": "jakarta.persistence.CheckConstraint[]"
+    },
+    {
+      "type": "jakarta.persistence.CollectionTable"
+    },
+    {
+      "type": "jakarta.persistence.ColumnResult"
+    },
+    {
+      "type": "jakarta.persistence.ColumnResult[]"
+    },
+    {
+      "type": "jakarta.persistence.ConnectionConsumer"
+    },
+    {
+      "type": "jakarta.persistence.ConnectionFunction"
+    },
+    {
+      "type": "jakarta.persistence.ConstructorResult"
+    },
+    {
+      "type": "jakarta.persistence.ConstructorResult[]"
+    },
+    {
+      "type": "jakarta.persistence.Convert"
+    },
+    {
+      "type": "jakarta.persistence.Convert[]"
+    },
+    {
+      "type": "jakarta.persistence.Converter"
+    },
+    {
+      "type": "jakarta.persistence.Converts"
+    },
+    {
+      "type": "jakarta.persistence.DiscriminatorColumn"
+    },
+    {
+      "type": "jakarta.persistence.DiscriminatorValue"
+    },
+    {
+      "type": "jakarta.persistence.ElementCollection"
+    },
+    {
+      "type": "jakarta.persistence.Embeddable"
+    },
+    {
+      "type": "jakarta.persistence.Embedded"
+    },
+    {
+      "type": "jakarta.persistence.EmbeddedId"
+    },
+    {
+      "type": "jakarta.persistence.EntityAgent"
+    },
+    {
+      "type": "jakarta.persistence.EntityListeners"
+    },
+    {
+      "type": "jakarta.persistence.EntityResult"
+    },
+    {
+      "type": "jakarta.persistence.EntityResult[]"
+    },
+    {
+      "type": "jakarta.persistence.Enumerated"
+    },
+    {
+      "type": "jakarta.persistence.EnumeratedValue"
+    },
+    {
+      "type": "jakarta.persistence.ExcludeDefaultListeners"
+    },
+    {
+      "type": "jakarta.persistence.ExcludeSuperclassListeners"
+    },
+    {
+      "type": "jakarta.persistence.FetchType"
+    },
+    {
+      "type": "jakarta.persistence.FieldResult"
+    },
+    {
+      "type": "jakarta.persistence.FieldResult[]"
+    },
+    {
+      "type": "jakarta.persistence.FindOption"
+    },
+    {
+      "type": "jakarta.persistence.ForeignKey"
+    },
+    {
+      "type": "jakarta.persistence.Index[]"
+    },
+    {
+      "type": "jakarta.persistence.Inheritance"
+    },
+    {
+      "type": "jakarta.persistence.JoinColumn"
+    },
+    {
+      "type": "jakarta.persistence.JoinColumn[]"
+    },
+    {
+      "type": "jakarta.persistence.JoinColumns"
+    },
+    {
+      "type": "jakarta.persistence.JoinTable"
+    },
+    {
+      "type": "jakarta.persistence.Lob"
+    },
+    {
+      "type": "jakarta.persistence.LockOption"
+    },
+    {
+      "type": "jakarta.persistence.ManyToMany"
+    },
+    {
+      "type": "jakarta.persistence.ManyToOne"
+    },
+    {
+      "type": "jakarta.persistence.MapKey"
+    },
+    {
+      "type": "jakarta.persistence.MapKeyClass"
+    },
+    {
+      "type": "jakarta.persistence.MapKeyColumn"
+    },
+    {
+      "type": "jakarta.persistence.MapKeyEnumerated"
+    },
+    {
+      "type": "jakarta.persistence.MapKeyJoinColumn"
+    },
+    {
+      "type": "jakarta.persistence.MapKeyJoinColumn[]"
+    },
+    {
+      "type": "jakarta.persistence.MapKeyJoinColumns"
+    },
+    {
+      "type": "jakarta.persistence.MapKeyTemporal"
+    },
+    {
+      "type": "jakarta.persistence.MapsId"
+    },
+    {
+      "type": "jakarta.persistence.NamedAttributeNode"
+    },
+    {
+      "type": "jakarta.persistence.NamedAttributeNode[]"
+    },
+    {
+      "type": "jakarta.persistence.NamedEntityGraph"
+    },
+    {
+      "type": "jakarta.persistence.NamedEntityGraph[]"
+    },
+    {
+      "type": "jakarta.persistence.NamedEntityGraphs"
+    },
+    {
+      "type": "jakarta.persistence.NamedNativeQueries"
+    },
+    {
+      "type": "jakarta.persistence.NamedNativeQuery"
+    },
+    {
+      "type": "jakarta.persistence.NamedNativeQuery[]"
+    },
+    {
+      "type": "jakarta.persistence.NamedQueries"
+    },
+    {
+      "type": "jakarta.persistence.NamedQuery"
+    },
+    {
+      "type": "jakarta.persistence.NamedQuery[]"
+    },
+    {
+      "type": "jakarta.persistence.NamedStoredProcedureQueries"
+    },
+    {
+      "type": "jakarta.persistence.NamedStoredProcedureQuery"
+    },
+    {
+      "type": "jakarta.persistence.NamedStoredProcedureQuery[]"
+    },
+    {
+      "type": "jakarta.persistence.NamedSubgraph"
+    },
+    {
+      "type": "jakarta.persistence.NamedSubgraph[]"
+    },
+    {
+      "type": "jakarta.persistence.OneToMany"
+    },
+    {
+      "type": "jakarta.persistence.OneToOne"
+    },
+    {
+      "type": "jakarta.persistence.OrderBy"
+    },
+    {
+      "type": "jakarta.persistence.OrderColumn"
+    },
+    {
+      "type": "jakarta.persistence.PersistenceConfiguration"
+    },
+    {
+      "type": "jakarta.persistence.PersistenceUnitTransactionType"
+    },
+    {
+      "type": "jakarta.persistence.PostLoad"
+    },
+    {
+      "type": "jakarta.persistence.PostPersist"
+    },
+    {
+      "type": "jakarta.persistence.PostRemove"
+    },
+    {
+      "type": "jakarta.persistence.PostUpdate"
+    },
+    {
+      "type": "jakarta.persistence.PrePersist"
+    },
+    {
+      "type": "jakarta.persistence.PreRemove"
+    },
+    {
+      "type": "jakarta.persistence.PreUpdate"
+    },
+    {
+      "type": "jakarta.persistence.PrimaryKeyJoinColumn"
+    },
+    {
+      "type": "jakarta.persistence.PrimaryKeyJoinColumn[]"
+    },
+    {
+      "type": "jakarta.persistence.PrimaryKeyJoinColumns"
+    },
+    {
+      "type": "jakarta.persistence.QueryHint"
+    },
+    {
+      "type": "jakarta.persistence.QueryHint[]"
+    },
+    {
+      "type": "jakarta.persistence.RefreshOption"
+    },
+    {
+      "type": "jakarta.persistence.SchemaManager"
+    },
+    {
+      "type": "jakarta.persistence.SecondaryTable"
+    },
+    {
+      "type": "jakarta.persistence.SecondaryTable[]"
+    },
+    {
+      "type": "jakarta.persistence.SecondaryTables"
+    },
+    {
+      "type": "jakarta.persistence.SequenceGenerator"
+    },
+    {
+      "type": "jakarta.persistence.SequenceGenerator[]"
+    },
+    {
+      "type": "jakarta.persistence.SequenceGenerators"
+    },
+    {
+      "type": "jakarta.persistence.SqlResultSetMapping"
+    },
+    {
+      "type": "jakarta.persistence.SqlResultSetMapping[]"
+    },
+    {
+      "type": "jakarta.persistence.SqlResultSetMappings"
+    },
+    {
+      "type": "jakarta.persistence.StoredProcedureParameter"
+    },
+    {
+      "type": "jakarta.persistence.StoredProcedureParameter[]"
+    },
+    {
+      "type": "jakarta.persistence.TableGenerator"
+    },
+    {
+      "type": "jakarta.persistence.TableGenerator[]"
+    },
+    {
+      "type": "jakarta.persistence.TableGenerators"
+    },
+    {
+      "type": "jakarta.persistence.Temporal"
+    },
+    {
+      "type": "jakarta.persistence.TypedQueryReference"
+    },
+    {
+      "type": "jakarta.persistence.UniqueConstraint[]"
+    },
+    {
+      "type": "jakarta.persistence.Version"
+    },
+    {
+      "type": "jakarta.persistence.criteria.CriteriaBuilder"
+    },
+    {
+      "type": "jakarta.persistence.criteria.CriteriaSelect"
+    },
+    {
+      "type": "jakarta.persistence.metamodel.BasicType"
+    },
+    {
+      "type": "jakarta.persistence.metamodel.EntityType"
+    },
+    {
+      "type": "jakarta.persistence.metamodel.Type"
+    },
+    {
+      "type": "jakarta.persistence.metamodel.Type$PersistenceType"
+    },
+    {
+      "type": "jakarta.xml.bind.JAXBContext"
+    },
+    {
+      "type": "java.io.Externalizable"
+    },
+    {
+      "type": "java.io.Flushable"
+    },
+    {
+      "type": "java.lang.CharSequence"
+    },
+    {
+      "type": "java.lang.annotation.ElementType"
+    },
+    {
+      "type": "java.lang.annotation.RetentionPolicy"
+    },
+    {
+      "methods": [
+        {
+          "name": "address",
+          "parameterTypes": []
+        },
+        {
+          "name": "ofBuffer",
+          "parameterTypes": [
+            "java.nio.Buffer"
+          ]
+        }
+      ],
+      "type": "java.lang.foreign.MemorySegment"
+    },
+    {
+      "methods": [
+        {
+          "name": "acquireFence",
+          "parameterTypes": []
+        }
+      ],
+      "type": "java.lang.invoke.VarHandle"
+    },
+    {
+      "type": "java.net.ProxySelector"
+    },
+    {
+      "type": "java.net.http.HttpClient$Builder"
+    },
+    {
+      "type": "java.sql.Blob"
+    },
+    {
+      "type": "java.sql.Clob"
+    },
+    {
+      "type": "java.sql.NClob"
+    },
+    {
+      "type": "java.sql.Time"
+    },
+    {
+      "type": "java.time.LocalDate"
+    },
+    {
+      "type": "java.time.LocalTime"
+    },
+    {
+      "type": "java.time.OffsetDateTime"
+    },
+    {
+      "type": "java.time.OffsetTime"
+    },
+    {
+      "type": "java.time.ZonedDateTime"
+    },
+    {
+      "type": "java.time.chrono.ChronoLocalDate"
+    },
+    {
+      "type": "java.time.chrono.ChronoLocalDateTime"
+    },
+    {
+      "type": "java.time.chrono.ChronoZonedDateTime"
+    },
+    {
+      "type": "java.time.temporal.Temporal"
+    },
+    {
+      "type": "java.time.temporal.TemporalAccessor"
+    },
+    {
+      "type": "java.time.temporal.TemporalAdjuster"
+    },
+    {
+      "type": "java.util.AbstractCollection"
+    },
+    {
+      "type": "java.util.ImmutableCollections$AbstractImmutableCollection"
+    },
+    {
+      "type": "java.util.ImmutableCollections$AbstractImmutableList"
+    },
+    {
+      "type": "java.util.ImmutableCollections$ListN"
+    },
+    {
+      "type": "java.util.OptionalLong"
+    },
+    {
+      "type": "java.util.RandomAccess"
+    },
+    {
+      "methods": [
+        {
+          "name": "nextBytes",
+          "parameterTypes": [
+            "byte[]"
+          ]
+        }
+      ],
+      "type": "java.util.SplittableRandom"
+    },
+    {
+      "type": "java.util.UUID"
+    },
+    {
+      "type": "java.util.concurrent.atomic.AtomicBoolean"
+    },
+    {
+      "type": "java.util.concurrent.atomic.AtomicInteger"
+    },
+    {
+      "type": "java.util.function.UnaryOperator"
+    },
+    {
+      "type": "jdk.internal.ValueBased"
+    },
+    {
+      "type": "jdk.internal.loader.BuiltinClassLoader"
+    },
+    {
+      "type": "kotlin.reflect.full.KClasses"
+    },
+    {
+      "type": "kotlinx.serialization.Serializable"
+    },
+    {
+      "type": "oracle.jdbc.provider.oson.OsonFactory"
+    },
+    {
+      "type": "org.apache.commons.logging.LogFactory"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.apache.commons.logging.impl.Slf4jLogFactory"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.apache.commons.logging.impl.WeakHashtable"
+    },
+    {
+      "type": "org.apache.commons.pool2.impl.GenericObjectPoolEditor"
+    },
+    {
+      "type": "org.apache.logging.log4j.util.EnvironmentPropertySource"
+    },
+    {
+      "type": "org.apache.logging.log4j.util.SystemPropertiesPropertySource"
+    },
+    {
+      "type": "org.cardanofoundation.tools.adahandle.resolver.config.AdaHandlePoliciesConfig"
+    },
+    {
+      "fields": [
+        {
+          "name": "$$beanFactory"
+        },
+        {
+          "name": "CGLIB$CALLBACK_FILTER"
+        },
+        {
+          "name": "CGLIB$FACTORY_DATA"
+        }
+      ],
+      "methods": [
+        {
+          "name": "CGLIB$SET_STATIC_CALLBACKS",
+          "parameterTypes": [
+            "org.springframework.cglib.proxy.Callback[]"
+          ]
+        }
+      ],
+      "type": "org.cardanofoundation.tools.adahandle.resolver.config.AdaHandlePoliciesConfig$$SpringCGLIB$$0"
+    },
+    {
+      "type": "org.cardanofoundation.tools.adahandle.resolver.config.NativeImageConfig"
+    },
+    {
+      "fields": [
+        {
+          "name": "$$beanFactory"
+        },
+        {
+          "name": "CGLIB$CALLBACK_FILTER"
+        },
+        {
+          "name": "CGLIB$FACTORY_DATA"
+        }
+      ],
+      "methods": [
+        {
+          "name": "CGLIB$SET_STATIC_CALLBACKS",
+          "parameterTypes": [
+            "org.springframework.cglib.proxy.Callback[]"
+          ]
+        }
+      ],
+      "type": "org.cardanofoundation.tools.adahandle.resolver.config.NativeImageConfig$$SpringCGLIB$$0"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.Class"
+          ]
+        }
+      ],
+      "type": "org.cardanofoundation.tools.adahandle.resolver.config.NativeImageConfig$$SpringCGLIB$$FastClass$$0"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.Class"
+          ]
+        }
+      ],
+      "type": "org.cardanofoundation.tools.adahandle.resolver.config.NativeImageConfig$$SpringCGLIB$$FastClass$$1"
+    },
+    {
+      "type": "org.cardanofoundation.tools.adahandle.resolver.entity.AdaHandleHistoryItem__Accessor_wq8txu"
+    },
+    {
+      "type": "org.cardanofoundation.tools.adahandle.resolver.entity.AdaHandle__Accessor_k4apdh"
+    },
+    {
+      "type": "org.cardanofoundation.tools.adahandle.resolver.metrics.AdaHandleCountMetrics"
+    },
+    {
+      "type": "org.cardanofoundation.tools.adahandle.resolver.metrics.AdaHandleMetrics"
+    },
+    {
+      "type": "org.cardanofoundation.tools.adahandle.resolver.metrics.MemoryMetrics"
+    },
+    {
+      "type": "org.cardanofoundation.tools.adahandle.resolver.metrics.MemoryMetrics$Heap"
+    },
+    {
+      "methods": [
+        {
+          "name": "deleteAllAfterSlot",
+          "parameterTypes": [
+            "long"
+          ]
+        },
+        {
+          "name": "findNamesWithSlotGreaterThan",
+          "parameterTypes": [
+            "long"
+          ]
+        }
+      ],
+      "type": "org.cardanofoundation.tools.adahandle.resolver.repository.AdaHandleHistoryRepositoryImpl__AotRepository"
+    },
+    {
+      "type": "org.cardanofoundation.tools.adahandle.resolver.repository.AdaHandleHistoryRepository__BeanDefinitions$1"
+    },
+    {
+      "methods": [
+        {
+          "name": "findAdaHandlesByPaymentAddress",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "findAdaHandlesByStakeAddress",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "findAddressesByAdaHandle",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ],
+      "type": "org.cardanofoundation.tools.adahandle.resolver.repository.AdaHandleRepositoryImpl__AotRepository"
+    },
+    {
+      "type": "org.cardanofoundation.tools.adahandle.resolver.repository.AdaHandleRepository__BeanDefinitions$1"
+    },
+    {
+      "type": "org.cardanofoundation.tools.adahandle.resolver.storage.AdaHandleProcessor$PendingMint"
+    },
+    {
+      "type": "org.cardanofoundation.tools.adahandle.resolver.sync.IndexerOffHealth"
+    },
+    {
+      "type": "org.cardanofoundation.tools.adahandle.resolver.sync.SyncAutoStartGuard"
+    },
+    {
+      "type": "org.cardanofoundation.tools.adahandle.resolver.sync.SyncStatusHeaders"
+    },
+    {
+      "methods": [
+        {
+          "name": "refresh",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.cardanofoundation.tools.adahandle.resolver.sync.SyncStatusProvider"
+    },
+    {
+      "type": "org.cardanofoundation.tools.adahandle.resolver.sync.SyncStatusSnapshot"
+    },
+    {
+      "type": "org.flywaydb.core.api.callback.Callback"
+    },
+    {
+      "type": "org.flywaydb.core.api.callback.CallbackEvent"
+    },
+    {
+      "type": "org.flywaydb.core.internal.proprietaryStubs.AwsSecretsManagerSupportStub"
+    },
+    {
+      "type": "org.flywaydb.core.internal.proprietaryStubs.CheckCommandExtensionStub"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.flywaydb.core.internal.proprietaryStubs.CherryPickConfigurationExtensionStub"
+    },
+    {
+      "type": "org.flywaydb.core.internal.proprietaryStubs.CherryPickSupportStub"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.flywaydb.core.internal.proprietaryStubs.DryRunConfigurationExtensionStub"
+    },
+    {
+      "type": "org.flywaydb.core.internal.proprietaryStubs.DryRunSupportStub"
+    },
+    {
+      "type": "org.flywaydb.core.internal.proprietaryStubs.ErrorOverrideInitializerStub"
+    },
+    {
+      "type": "org.flywaydb.core.internal.proprietaryStubs.ErrorOverridesSupportStub"
+    },
+    {
+      "type": "org.flywaydb.core.internal.proprietaryStubs.LicenseSupportStub"
+    },
+    {
+      "type": "org.flywaydb.core.internal.proprietaryStubs.OfflinePermitConfigurationExtensionStub"
+    },
+    {
+      "type": "org.flywaydb.core.internal.proprietaryStubs.ShouldExecuteEvaluatorStub"
+    },
+    {
+      "type": "org.flywaydb.core.internal.proprietaryStubs.UndoCommandExtensionStub"
+    },
+    {
+      "type": "org.flywaydb.core.internal.scanner.classpath.ClasspathLocationHandlerImpl"
+    },
+    {
+      "type": "org.flywaydb.core.internal.scanner.filesystem.FilesystemLocationHandler"
+    },
+    {
+      "type": "org.h2.command.Command"
+    },
+    {
+      "type": "org.h2.engine.SessionLocal"
+    },
+    {
+      "fields": [
+        {
+          "name": "page"
+        }
+      ],
+      "type": "org.h2.mvstore.Page$PageReference"
+    },
+    {
+      "type": "org.hibernate.SharedStatelessSessionBuilder"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ],
+      "type": "org.hibernate.action.internal.ActionLogging_$logger"
+    },
+    {
+      "type": "org.hibernate.annotations.Any"
+    },
+    {
+      "type": "org.hibernate.annotations.AnyDiscriminator"
+    },
+    {
+      "type": "org.hibernate.annotations.AnyDiscriminatorImplicitValues"
+    },
+    {
+      "type": "org.hibernate.annotations.AnyDiscriminatorValue"
+    },
+    {
+      "type": "org.hibernate.annotations.AnyDiscriminatorValue[]"
+    },
+    {
+      "type": "org.hibernate.annotations.AnyDiscriminatorValues"
+    },
+    {
+      "type": "org.hibernate.annotations.AnyKeyJavaClass"
+    },
+    {
+      "type": "org.hibernate.annotations.AnyKeyJavaType"
+    },
+    {
+      "type": "org.hibernate.annotations.AnyKeyJdbcType"
+    },
+    {
+      "type": "org.hibernate.annotations.AnyKeyJdbcTypeCode"
+    },
+    {
+      "type": "org.hibernate.annotations.Array"
+    },
+    {
+      "type": "org.hibernate.annotations.AttributeAccessor"
+    },
+    {
+      "type": "org.hibernate.annotations.AttributeBinderType"
+    },
+    {
+      "type": "org.hibernate.annotations.Audited"
+    },
+    {
+      "type": "org.hibernate.annotations.Bag"
+    },
+    {
+      "type": "org.hibernate.annotations.BatchSize"
+    },
+    {
+      "type": "org.hibernate.annotations.Cache"
+    },
+    {
+      "type": "org.hibernate.annotations.Cascade"
+    },
+    {
+      "type": "org.hibernate.annotations.CascadeType[]"
+    },
+    {
+      "type": "org.hibernate.annotations.Changelog"
+    },
+    {
+      "type": "org.hibernate.annotations.Check"
+    },
+    {
+      "type": "org.hibernate.annotations.Check[]"
+    },
+    {
+      "type": "org.hibernate.annotations.Checks"
+    },
+    {
+      "type": "org.hibernate.annotations.Collate"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionId"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionIdJavaClass"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionIdJavaType"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionIdJdbcType"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionIdJdbcTypeCode"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionIdMutability"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionIdType"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionType"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionTypeRegistration"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionTypeRegistration[]"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionTypeRegistrations"
+    },
+    {
+      "type": "org.hibernate.annotations.ColumnDefault"
+    },
+    {
+      "type": "org.hibernate.annotations.ColumnTransformer"
+    },
+    {
+      "type": "org.hibernate.annotations.ColumnTransformer[]"
+    },
+    {
+      "type": "org.hibernate.annotations.ColumnTransformers"
+    },
+    {
+      "type": "org.hibernate.annotations.Comment"
+    },
+    {
+      "type": "org.hibernate.annotations.Comment[]"
+    },
+    {
+      "type": "org.hibernate.annotations.Comments"
+    },
+    {
+      "type": "org.hibernate.annotations.CompositeType"
+    },
+    {
+      "type": "org.hibernate.annotations.CompositeTypeRegistration"
+    },
+    {
+      "type": "org.hibernate.annotations.CompositeTypeRegistration[]"
+    },
+    {
+      "type": "org.hibernate.annotations.CompositeTypeRegistrations"
+    },
+    {
+      "type": "org.hibernate.annotations.ConcreteProxy"
+    },
+    {
+      "type": "org.hibernate.annotations.ConverterRegistration"
+    },
+    {
+      "type": "org.hibernate.annotations.ConverterRegistration[]"
+    },
+    {
+      "type": "org.hibernate.annotations.ConverterRegistrations"
+    },
+    {
+      "type": "org.hibernate.annotations.CurrentTimestamp"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$Check"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$Check[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$Checks"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$ColumnDefault"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$ColumnDefault[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$ColumnDefaults"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$DiscriminatorFormula"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$DiscriminatorFormula[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$DiscriminatorFormulas"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$FilterDefOverrides"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$FilterDefs"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$FilterDefs[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$FilterOverrides"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$Filters"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$Filters[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$Formula"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$Formula[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$Formulas"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$GeneratedColumn"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$GeneratedColumn[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$GeneratedColumns"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$JoinFormula"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$JoinFormula[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$JoinFormulas"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLDelete"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLDeleteAll"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLDeleteAll[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLDeleteAlls"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLDelete[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLDeletes"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLInsert"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLInsert[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLInserts"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLOrder"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLOrder[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLOrders"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLRestriction"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLRestriction[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLRestrictions"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLSelect"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLSelect[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLSelects"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLUpdate"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLUpdate[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLUpdates"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$Version"
+    },
+    {
+      "type": "org.hibernate.annotations.DiscriminatorFormula"
+    },
+    {
+      "type": "org.hibernate.annotations.DiscriminatorOptions"
+    },
+    {
+      "type": "org.hibernate.annotations.DynamicInsert"
+    },
+    {
+      "type": "org.hibernate.annotations.EmbeddableInstantiator"
+    },
+    {
+      "type": "org.hibernate.annotations.EmbeddableInstantiatorRegistration"
+    },
+    {
+      "type": "org.hibernate.annotations.EmbeddableInstantiatorRegistration[]"
+    },
+    {
+      "type": "org.hibernate.annotations.EmbeddableInstantiatorRegistrations"
+    },
+    {
+      "type": "org.hibernate.annotations.EmbeddedColumnNaming"
+    },
+    {
+      "type": "org.hibernate.annotations.EmbeddedTable"
+    },
+    {
+      "type": "org.hibernate.annotations.Fetch"
+    },
+    {
+      "type": "org.hibernate.annotations.FetchProfile"
+    },
+    {
+      "type": "org.hibernate.annotations.FetchProfile$FetchOverride[]"
+    },
+    {
+      "type": "org.hibernate.annotations.FetchProfileOverride"
+    },
+    {
+      "type": "org.hibernate.annotations.FetchProfileOverride[]"
+    },
+    {
+      "type": "org.hibernate.annotations.FetchProfileOverrides"
+    },
+    {
+      "type": "org.hibernate.annotations.FetchProfile[]"
+    },
+    {
+      "type": "org.hibernate.annotations.FetchProfiles"
+    },
+    {
+      "type": "org.hibernate.annotations.Filter"
+    },
+    {
+      "type": "org.hibernate.annotations.FilterDef"
+    },
+    {
+      "type": "org.hibernate.annotations.FilterDef[]"
+    },
+    {
+      "type": "org.hibernate.annotations.FilterDefs"
+    },
+    {
+      "type": "org.hibernate.annotations.FilterJoinTable"
+    },
+    {
+      "type": "org.hibernate.annotations.FilterJoinTable[]"
+    },
+    {
+      "type": "org.hibernate.annotations.FilterJoinTables"
+    },
+    {
+      "type": "org.hibernate.annotations.Filter[]"
+    },
+    {
+      "type": "org.hibernate.annotations.Filters"
+    },
+    {
+      "type": "org.hibernate.annotations.Formula"
+    },
+    {
+      "type": "org.hibernate.annotations.FractionalSeconds"
+    },
+    {
+      "type": "org.hibernate.annotations.Generated"
+    },
+    {
+      "type": "org.hibernate.annotations.GeneratedColumn"
+    },
+    {
+      "type": "org.hibernate.annotations.GenericGenerator"
+    },
+    {
+      "type": "org.hibernate.annotations.GenericGenerator[]"
+    },
+    {
+      "type": "org.hibernate.annotations.GenericGenerators"
+    },
+    {
+      "type": "org.hibernate.annotations.HQLSelect"
+    },
+    {
+      "type": "org.hibernate.annotations.IdGeneratorType"
+    },
+    {
+      "type": "org.hibernate.annotations.Immutable"
+    },
+    {
+      "type": "org.hibernate.annotations.Imported"
+    },
+    {
+      "type": "org.hibernate.annotations.Instantiator"
+    },
+    {
+      "type": "org.hibernate.annotations.JavaType"
+    },
+    {
+      "type": "org.hibernate.annotations.JavaTypeRegistration"
+    },
+    {
+      "type": "org.hibernate.annotations.JavaTypeRegistration[]"
+    },
+    {
+      "type": "org.hibernate.annotations.JavaTypeRegistrations"
+    },
+    {
+      "type": "org.hibernate.annotations.JdbcType"
+    },
+    {
+      "type": "org.hibernate.annotations.JdbcTypeCode"
+    },
+    {
+      "type": "org.hibernate.annotations.JdbcTypeRegistration"
+    },
+    {
+      "type": "org.hibernate.annotations.JdbcTypeRegistration[]"
+    },
+    {
+      "type": "org.hibernate.annotations.JdbcTypeRegistrations"
+    },
+    {
+      "type": "org.hibernate.annotations.JoinColumnOrFormula"
+    },
+    {
+      "type": "org.hibernate.annotations.JoinColumnOrFormula[]"
+    },
+    {
+      "type": "org.hibernate.annotations.JoinColumnsOrFormulas"
+    },
+    {
+      "type": "org.hibernate.annotations.JoinFormula"
+    },
+    {
+      "type": "org.hibernate.annotations.LazyGroup"
+    },
+    {
+      "type": "org.hibernate.annotations.ListIndexBase"
+    },
+    {
+      "type": "org.hibernate.annotations.ListIndexJavaType"
+    },
+    {
+      "type": "org.hibernate.annotations.ListIndexJdbcType"
+    },
+    {
+      "type": "org.hibernate.annotations.ListIndexJdbcTypeCode"
+    },
+    {
+      "type": "org.hibernate.annotations.ManyToAny"
+    },
+    {
+      "type": "org.hibernate.annotations.MapKeyCompositeType"
+    },
+    {
+      "type": "org.hibernate.annotations.MapKeyJavaType"
+    },
+    {
+      "type": "org.hibernate.annotations.MapKeyJdbcType"
+    },
+    {
+      "type": "org.hibernate.annotations.MapKeyJdbcTypeCode"
+    },
+    {
+      "type": "org.hibernate.annotations.MapKeyMutability"
+    },
+    {
+      "type": "org.hibernate.annotations.MapKeyType"
+    },
+    {
+      "type": "org.hibernate.annotations.Mutability"
+    },
+    {
+      "type": "org.hibernate.annotations.NamedEntityGraph"
+    },
+    {
+      "type": "org.hibernate.annotations.NamedEntityGraph[]"
+    },
+    {
+      "type": "org.hibernate.annotations.NamedEntityGraphs"
+    },
+    {
+      "type": "org.hibernate.annotations.NamedNativeQueries"
+    },
+    {
+      "type": "org.hibernate.annotations.NamedNativeQuery"
+    },
+    {
+      "type": "org.hibernate.annotations.NamedNativeQuery[]"
+    },
+    {
+      "type": "org.hibernate.annotations.NamedQueries"
+    },
+    {
+      "type": "org.hibernate.annotations.NamedQuery"
+    },
+    {
+      "type": "org.hibernate.annotations.NamedQuery[]"
+    },
+    {
+      "type": "org.hibernate.annotations.Nationalized"
+    },
+    {
+      "type": "org.hibernate.annotations.NativeGenerator"
+    },
+    {
+      "type": "org.hibernate.annotations.NaturalId"
+    },
+    {
+      "type": "org.hibernate.annotations.NaturalIdCache"
+    },
+    {
+      "type": "org.hibernate.annotations.NaturalIdClass"
+    },
+    {
+      "type": "org.hibernate.annotations.NotFound"
+    },
+    {
+      "type": "org.hibernate.annotations.OnDelete"
+    },
+    {
+      "type": "org.hibernate.annotations.OptimisticLock"
+    },
+    {
+      "type": "org.hibernate.annotations.OptimisticLocking"
+    },
+    {
+      "type": "org.hibernate.annotations.ParamDef"
+    },
+    {
+      "type": "org.hibernate.annotations.ParamDef[]"
+    },
+    {
+      "type": "org.hibernate.annotations.Parameter[]"
+    },
+    {
+      "type": "org.hibernate.annotations.Parent"
+    },
+    {
+      "type": "org.hibernate.annotations.PartitionKey"
+    },
+    {
+      "type": "org.hibernate.annotations.PropertyRef"
+    },
+    {
+      "type": "org.hibernate.annotations.QueryCacheLayout"
+    },
+    {
+      "type": "org.hibernate.annotations.RowId"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLDelete"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLDeleteAll"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLDelete[]"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLDeletes"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLInsert"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLInsert[]"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLInserts"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLJoinTableRestriction"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLOrder"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLRestriction"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLSelect"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLUpdate"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLUpdate[]"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLUpdates"
+    },
+    {
+      "type": "org.hibernate.annotations.SecondaryRow"
+    },
+    {
+      "type": "org.hibernate.annotations.SecondaryRow[]"
+    },
+    {
+      "type": "org.hibernate.annotations.SecondaryRows"
+    },
+    {
+      "type": "org.hibernate.annotations.SoftDelete"
+    },
+    {
+      "type": "org.hibernate.annotations.SortComparator"
+    },
+    {
+      "type": "org.hibernate.annotations.SortNatural"
+    },
+    {
+      "type": "org.hibernate.annotations.Source"
+    },
+    {
+      "type": "org.hibernate.annotations.SqlFragmentAlias"
+    },
+    {
+      "type": "org.hibernate.annotations.SqlFragmentAlias[]"
+    },
+    {
+      "type": "org.hibernate.annotations.Struct"
+    },
+    {
+      "type": "org.hibernate.annotations.Subselect"
+    },
+    {
+      "type": "org.hibernate.annotations.Synchronize"
+    },
+    {
+      "type": "org.hibernate.annotations.TargetEmbeddable"
+    },
+    {
+      "type": "org.hibernate.annotations.Temporal"
+    },
+    {
+      "type": "org.hibernate.annotations.Temporal$Excluded"
+    },
+    {
+      "type": "org.hibernate.annotations.Temporal$HistoryPartitioning"
+    },
+    {
+      "type": "org.hibernate.annotations.Temporal$HistoryTable"
+    },
+    {
+      "type": "org.hibernate.annotations.TenantId"
+    },
+    {
+      "type": "org.hibernate.annotations.TimeZoneColumn"
+    },
+    {
+      "type": "org.hibernate.annotations.TimeZoneStorage"
+    },
+    {
+      "type": "org.hibernate.annotations.TypeBinderType"
+    },
+    {
+      "type": "org.hibernate.annotations.TypeRegistration"
+    },
+    {
+      "type": "org.hibernate.annotations.TypeRegistration[]"
+    },
+    {
+      "type": "org.hibernate.annotations.TypeRegistrations"
+    },
+    {
+      "type": "org.hibernate.annotations.UuidGenerator"
+    },
+    {
+      "type": "org.hibernate.annotations.View"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ],
+      "type": "org.hibernate.boot.BootLogging_$logger"
+    },
+    {
+      "type": "org.hibernate.boot.internal.Abstract"
+    },
+    {
+      "type": "org.hibernate.boot.internal.AnyKeyType"
+    },
+    {
+      "type": "org.hibernate.boot.internal.CollectionClassification"
+    },
+    {
+      "type": "org.hibernate.boot.internal.Extends"
+    },
+    {
+      "type": "org.hibernate.boot.internal.Target"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.hibernate.boot.model.naming.PhysicalNamingStrategySnakeCaseImpl"
+    },
+    {
+      "fields": [
+        {
+          "name": "DIALECT_OVERRIDE_CHECK"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_CHECKS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_COLUMN_DEFAULT"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_COLUMN_DEFAULTS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_DISCRIMINATOR_FORMULA"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_DISCRIMINATOR_FORMULAS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_FILTERS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_FILTER_DEFS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_FILTER_DEF_OVERRIDES"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_FILTER_OVERRIDES"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_FORMULA"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_FORMULAS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_GENERATED_COLUMN"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_GENERATED_COLUMNS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_JOIN_FORMULA"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_JOIN_FORMULAS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_DELETE"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_DELETES"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_DELETE_ALL"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_DELETE_ALLS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_INSERT"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_INSERTS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_ORDER"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_ORDERS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_RESTRICTION"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_RESTRICTIONS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_SELECT"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_SELECTS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_UPDATE"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_UPDATES"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_VERSION"
+        },
+        {
+          "name": "FETCH_PROFILE_OVERRIDE"
+        },
+        {
+          "name": "FETCH_PROFILE_OVERRIDES"
+        }
+      ],
+      "type": "org.hibernate.boot.models.DialectOverrideAnnotations"
+    },
+    {
+      "fields": [
+        {
+          "name": "ANY"
+        },
+        {
+          "name": "ANY_DISCRIMINATOR"
+        },
+        {
+          "name": "ANY_DISCRIMINATOR_IMPLICIT_VALUES"
+        },
+        {
+          "name": "ANY_DISCRIMINATOR_VALUE"
+        },
+        {
+          "name": "ANY_DISCRIMINATOR_VALUES"
+        },
+        {
+          "name": "ANY_KEY_JAVA_CLASS"
+        },
+        {
+          "name": "ANY_KEY_JAVA_TYPE"
+        },
+        {
+          "name": "ANY_KEY_JDBC_TYPE"
+        },
+        {
+          "name": "ANY_KEY_JDBC_TYPE_CODE"
+        },
+        {
+          "name": "ANY_KEY_TYPE"
+        },
+        {
+          "name": "ARRAY"
+        },
+        {
+          "name": "ATTRIBUTE_ACCESSOR"
+        },
+        {
+          "name": "ATTRIBUTE_BINDER_TYPE"
+        },
+        {
+          "name": "BAG"
+        },
+        {
+          "name": "BATCH_SIZE"
+        },
+        {
+          "name": "CACHE"
+        },
+        {
+          "name": "CASCADE"
+        },
+        {
+          "name": "CHECK"
+        },
+        {
+          "name": "CHECKS"
+        },
+        {
+          "name": "COLLATE"
+        },
+        {
+          "name": "COLLECTION_CLASSIFICATION"
+        },
+        {
+          "name": "COLLECTION_ID"
+        },
+        {
+          "name": "COLLECTION_ID_JAVA_CLASS"
+        },
+        {
+          "name": "COLLECTION_ID_JAVA_TYPE"
+        },
+        {
+          "name": "COLLECTION_ID_JDBC_TYPE"
+        },
+        {
+          "name": "COLLECTION_ID_JDBC_TYPE_CODE"
+        },
+        {
+          "name": "COLLECTION_ID_MUTABILITY"
+        },
+        {
+          "name": "COLLECTION_ID_TYPE"
+        },
+        {
+          "name": "COLLECTION_TYPE"
+        },
+        {
+          "name": "COLLECTION_TYPE_REGISTRATION"
+        },
+        {
+          "name": "COLLECTION_TYPE_REGISTRATIONS"
+        },
+        {
+          "name": "COLUMN_DEFAULT"
+        },
+        {
+          "name": "COLUMN_TRANSFORMER"
+        },
+        {
+          "name": "COLUMN_TRANSFORMERS"
+        },
+        {
+          "name": "COMMENT"
+        },
+        {
+          "name": "COMMENTS"
+        },
+        {
+          "name": "COMPOSITE_TYPE"
+        },
+        {
+          "name": "COMPOSITE_TYPE_REGISTRATION"
+        },
+        {
+          "name": "COMPOSITE_TYPE_REGISTRATIONS"
+        },
+        {
+          "name": "CONCRETE_PROXY"
+        },
+        {
+          "name": "CONVERTER_REGISTRATION"
+        },
+        {
+          "name": "CONVERTER_REGISTRATIONS"
+        },
+        {
+          "name": "CREATION_TIMESTAMP"
+        },
+        {
+          "name": "CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "DISCRIMINATOR_FORMULA"
+        },
+        {
+          "name": "DISCRIMINATOR_OPTIONS"
+        },
+        {
+          "name": "DYNAMIC_INSERT"
+        },
+        {
+          "name": "DYNAMIC_UPDATE"
+        },
+        {
+          "name": "EMBEDDABLE_INSTANTIATOR"
+        },
+        {
+          "name": "EMBEDDABLE_INSTANTIATOR_REGISTRATION"
+        },
+        {
+          "name": "EMBEDDABLE_INSTANTIATOR_REGISTRATIONS"
+        },
+        {
+          "name": "EMBEDDED_COLUMN_NAMING"
+        },
+        {
+          "name": "EMBEDDED_TABLE"
+        },
+        {
+          "name": "FETCH"
+        },
+        {
+          "name": "FETCH_PROFILE"
+        },
+        {
+          "name": "FETCH_PROFILES"
+        },
+        {
+          "name": "FILTER"
+        },
+        {
+          "name": "FILTERS"
+        },
+        {
+          "name": "FILTER_DEF"
+        },
+        {
+          "name": "FILTER_DEFS"
+        },
+        {
+          "name": "FILTER_JOIN_TABLE"
+        },
+        {
+          "name": "FILTER_JOIN_TABLES"
+        },
+        {
+          "name": "FORMULA"
+        },
+        {
+          "name": "FRACTIONAL_SECONDS"
+        },
+        {
+          "name": "GENERATED"
+        },
+        {
+          "name": "GENERATED_COLUMN"
+        },
+        {
+          "name": "GENERIC_GENERATOR"
+        },
+        {
+          "name": "GENERIC_GENERATORS"
+        },
+        {
+          "name": "HQL_SELECT"
+        },
+        {
+          "name": "ID_GENERATOR_TYPE"
+        },
+        {
+          "name": "IMMUTABLE"
+        },
+        {
+          "name": "IMPORTED"
+        },
+        {
+          "name": "INSTANTIATOR"
+        },
+        {
+          "name": "JAVA_TYPE"
+        },
+        {
+          "name": "JAVA_TYPE_REGISTRATION"
+        },
+        {
+          "name": "JAVA_TYPE_REGISTRATIONS"
+        },
+        {
+          "name": "JDBC_TYPE"
+        },
+        {
+          "name": "JDBC_TYPE_CODE"
+        },
+        {
+          "name": "JDBC_TYPE_REGISTRATION"
+        },
+        {
+          "name": "JDBC_TYPE_REGISTRATIONS"
+        },
+        {
+          "name": "JOIN_COLUMNS_OR_FORMULAS"
+        },
+        {
+          "name": "JOIN_COLUMN_OR_FORMULA"
+        },
+        {
+          "name": "JOIN_FORMULA"
+        },
+        {
+          "name": "LAZY_GROUP"
+        },
+        {
+          "name": "LIST_INDEX_BASE"
+        },
+        {
+          "name": "LIST_INDEX_JAVA_TYPE"
+        },
+        {
+          "name": "LIST_INDEX_JDBC_TYPE"
+        },
+        {
+          "name": "LIST_INDEX_JDBC_TYPE_CODE"
+        },
+        {
+          "name": "MANY_TO_ANY"
+        },
+        {
+          "name": "MAP_KEY_COMPOSITE_TYPE"
+        },
+        {
+          "name": "MAP_KEY_JAVA_TYPE"
+        },
+        {
+          "name": "MAP_KEY_JDBC_TYPE"
+        },
+        {
+          "name": "MAP_KEY_JDBC_TYPE_CODE"
+        },
+        {
+          "name": "MAP_KEY_MUTABILITY"
+        },
+        {
+          "name": "MAP_KEY_TYPE"
+        },
+        {
+          "name": "MUTABILITY"
+        },
+        {
+          "name": "NAMED_ENTITY_GRAPH"
+        },
+        {
+          "name": "NAMED_ENTITY_GRAPHS"
+        },
+        {
+          "name": "NAMED_NATIVE_QUERIES"
+        },
+        {
+          "name": "NAMED_NATIVE_QUERY"
+        },
+        {
+          "name": "NAMED_QUERIES"
+        },
+        {
+          "name": "NAMED_QUERY"
+        },
+        {
+          "name": "NATIONALIZED"
+        },
+        {
+          "name": "NATIVE_GENERATOR"
+        },
+        {
+          "name": "NATURAL_ID"
+        },
+        {
+          "name": "NATURAL_ID_CACHE"
+        },
+        {
+          "name": "NATURAL_ID_CLASS"
+        },
+        {
+          "name": "NOT_FOUND"
+        },
+        {
+          "name": "ON_DELETE"
+        },
+        {
+          "name": "OPTIMISTIC_LOCK"
+        },
+        {
+          "name": "OPTIMISTIC_LOCKING"
+        },
+        {
+          "name": "PARAMETER"
+        },
+        {
+          "name": "PARAM_DEF"
+        },
+        {
+          "name": "PARENT"
+        },
+        {
+          "name": "PARTITION_KEY"
+        },
+        {
+          "name": "PROPERTY_REF"
+        },
+        {
+          "name": "QUERY_CACHE_LAYOUT"
+        },
+        {
+          "name": "ROW_ID"
+        },
+        {
+          "name": "SECONDARY_ROW"
+        },
+        {
+          "name": "SECONDARY_ROWS"
+        },
+        {
+          "name": "SOFT_DELETE"
+        },
+        {
+          "name": "SORT_COMPARATOR"
+        },
+        {
+          "name": "SORT_NATURAL"
+        },
+        {
+          "name": "SOURCE"
+        },
+        {
+          "name": "SQL_DELETE"
+        },
+        {
+          "name": "SQL_DELETES"
+        },
+        {
+          "name": "SQL_DELETE_ALL"
+        },
+        {
+          "name": "SQL_FRAGMENT_ALIAS"
+        },
+        {
+          "name": "SQL_INSERT"
+        },
+        {
+          "name": "SQL_INSERTS"
+        },
+        {
+          "name": "SQL_JOIN_TABLE_RESTRICTION"
+        },
+        {
+          "name": "SQL_ORDER"
+        },
+        {
+          "name": "SQL_RESTRICTION"
+        },
+        {
+          "name": "SQL_SELECT"
+        },
+        {
+          "name": "SQL_UPDATE"
+        },
+        {
+          "name": "SQL_UPDATES"
+        },
+        {
+          "name": "STRUCT"
+        },
+        {
+          "name": "SUBSELECT"
+        },
+        {
+          "name": "SYNCHRONIZE"
+        },
+        {
+          "name": "TARGET_EMBEDDABLE"
+        },
+        {
+          "name": "TEMPORAL"
+        },
+        {
+          "name": "TEMPORAL_EXCLUDED"
+        },
+        {
+          "name": "TEMPORAL_HISTORY_PARTITIONING"
+        },
+        {
+          "name": "TEMPORAL_HISTORY_TABLE"
+        },
+        {
+          "name": "TENANT_ID"
+        },
+        {
+          "name": "TIME_ZONE_COLUMN"
+        },
+        {
+          "name": "TIME_ZONE_STORAGE"
+        },
+        {
+          "name": "TYPE"
+        },
+        {
+          "name": "TYPE_BINDER_TYPE"
+        },
+        {
+          "name": "TYPE_REGISTRATION"
+        },
+        {
+          "name": "TYPE_REGISTRATIONS"
+        },
+        {
+          "name": "UPDATE_TIMESTAMP"
+        },
+        {
+          "name": "UUID_GENERATOR"
+        },
+        {
+          "name": "VALUE_GENERATION_TYPE"
+        },
+        {
+          "name": "VIEW"
+        }
+      ],
+      "type": "org.hibernate.boot.models.HibernateAnnotations"
+    },
+    {
+      "fields": [
+        {
+          "name": "ACCESS"
+        },
+        {
+          "name": "ASSOCIATION_OVERRIDE"
+        },
+        {
+          "name": "ASSOCIATION_OVERRIDES"
+        },
+        {
+          "name": "ATTRIBUTE_OVERRIDE"
+        },
+        {
+          "name": "ATTRIBUTE_OVERRIDES"
+        },
+        {
+          "name": "BASIC"
+        },
+        {
+          "name": "CACHEABLE"
+        },
+        {
+          "name": "CHECK_CONSTRAINT"
+        },
+        {
+          "name": "COLLECTION_TABLE"
+        },
+        {
+          "name": "COLUMN"
+        },
+        {
+          "name": "COLUMN_RESULT"
+        },
+        {
+          "name": "CONSTRUCTOR_RESULT"
+        },
+        {
+          "name": "CONVERT"
+        },
+        {
+          "name": "CONVERTER"
+        },
+        {
+          "name": "CONVERTS"
+        },
+        {
+          "name": "DISCRIMINATOR_COLUMN"
+        },
+        {
+          "name": "DISCRIMINATOR_VALUE"
+        },
+        {
+          "name": "ELEMENT_COLLECTION"
+        },
+        {
+          "name": "EMBEDDABLE"
+        },
+        {
+          "name": "EMBEDDED"
+        },
+        {
+          "name": "EMBEDDED_ID"
+        },
+        {
+          "name": "ENTITY"
+        },
+        {
+          "name": "ENTITY_LISTENERS"
+        },
+        {
+          "name": "ENTITY_RESULT"
+        },
+        {
+          "name": "ENUMERATED"
+        },
+        {
+          "name": "ENUMERATED_VALUE"
+        },
+        {
+          "name": "EXCLUDE_DEFAULT_LISTENERS"
+        },
+        {
+          "name": "EXCLUDE_SUPERCLASS_LISTENERS"
+        },
+        {
+          "name": "FIELD_RESULT"
+        },
+        {
+          "name": "FOREIGN_KEY"
+        },
+        {
+          "name": "GENERATED_VALUE"
+        },
+        {
+          "name": "ID"
+        },
+        {
+          "name": "ID_CLASS"
+        },
+        {
+          "name": "INDEX"
+        },
+        {
+          "name": "INHERITANCE"
+        },
+        {
+          "name": "JOIN_COLUMN"
+        },
+        {
+          "name": "JOIN_COLUMNS"
+        },
+        {
+          "name": "JOIN_TABLE"
+        },
+        {
+          "name": "LOB"
+        },
+        {
+          "name": "MANY_TO_MANY"
+        },
+        {
+          "name": "MANY_TO_ONE"
+        },
+        {
+          "name": "MAPPED_SUPERCLASS"
+        },
+        {
+          "name": "MAPS_ID"
+        },
+        {
+          "name": "MAP_KEY"
+        },
+        {
+          "name": "MAP_KEY_CLASS"
+        },
+        {
+          "name": "MAP_KEY_COLUMN"
+        },
+        {
+          "name": "MAP_KEY_ENUMERATED"
+        },
+        {
+          "name": "MAP_KEY_JOIN_COLUMN"
+        },
+        {
+          "name": "MAP_KEY_JOIN_COLUMNS"
+        },
+        {
+          "name": "MAP_KEY_TEMPORAL"
+        },
+        {
+          "name": "NAMED_ATTRIBUTE_NODE"
+        },
+        {
+          "name": "NAMED_ENTITY_GRAPH"
+        },
+        {
+          "name": "NAMED_ENTITY_GRAPHS"
+        },
+        {
+          "name": "NAMED_NATIVE_QUERIES"
+        },
+        {
+          "name": "NAMED_NATIVE_QUERY"
+        },
+        {
+          "name": "NAMED_QUERIES"
+        },
+        {
+          "name": "NAMED_QUERY"
+        },
+        {
+          "name": "NAMED_STORED_PROCEDURE_QUERIES"
+        },
+        {
+          "name": "NAMED_STORED_PROCEDURE_QUERY"
+        },
+        {
+          "name": "NAMED_SUBGRAPH"
+        },
+        {
+          "name": "ONE_TO_MANY"
+        },
+        {
+          "name": "ONE_TO_ONE"
+        },
+        {
+          "name": "ORDER_BY"
+        },
+        {
+          "name": "ORDER_COLUMN"
+        },
+        {
+          "name": "POST_LOAD"
+        },
+        {
+          "name": "POST_PERSIST"
+        },
+        {
+          "name": "POST_REMOVE"
+        },
+        {
+          "name": "POST_UPDATE"
+        },
+        {
+          "name": "PRE_PERSIST"
+        },
+        {
+          "name": "PRE_REMOVE"
+        },
+        {
+          "name": "PRE_UPDATE"
+        },
+        {
+          "name": "PRIMARY_KEY_JOIN_COLUMN"
+        },
+        {
+          "name": "PRIMARY_KEY_JOIN_COLUMNS"
+        },
+        {
+          "name": "QUERY_HINT"
+        },
+        {
+          "name": "SECONDARY_TABLE"
+        },
+        {
+          "name": "SECONDARY_TABLES"
+        },
+        {
+          "name": "SEQUENCE_GENERATOR"
+        },
+        {
+          "name": "SEQUENCE_GENERATORS"
+        },
+        {
+          "name": "SQL_RESULT_SET_MAPPING"
+        },
+        {
+          "name": "SQL_RESULT_SET_MAPPINGS"
+        },
+        {
+          "name": "STORED_PROCEDURE_PARAMETER"
+        },
+        {
+          "name": "TABLE"
+        },
+        {
+          "name": "TABLE_GENERATOR"
+        },
+        {
+          "name": "TABLE_GENERATORS"
+        },
+        {
+          "name": "TEMPORAL"
+        },
+        {
+          "name": "TRANSIENT"
+        },
+        {
+          "name": "UNIQUE_CONSTRAINT"
+        },
+        {
+          "name": "VERSION"
+        }
+      ],
+      "type": "org.hibernate.boot.models.JpaAnnotations"
+    },
+    {
+      "fields": [
+        {
+          "name": "ABSTRACT"
+        },
+        {
+          "name": "ANY_KEY_TYPE"
+        },
+        {
+          "name": "COLLECTION_CLASSIFICATION"
+        },
+        {
+          "name": "EXTENDS"
+        },
+        {
+          "name": "TARGET"
+        }
+      ],
+      "type": "org.hibernate.boot.models.XmlAnnotations"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.hibernate.models.spi.ModelsContext"
+          ]
+        }
+      ],
+      "type": "org.hibernate.boot.models.annotations.internal.CacheAnnotation"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "jakarta.persistence.Column",
+            "org.hibernate.models.spi.ModelsContext"
+          ]
+        }
+      ],
+      "type": "org.hibernate.boot.models.annotations.internal.ColumnJpaAnnotation"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.hibernate.annotations.CreationTimestamp",
+            "org.hibernate.models.spi.ModelsContext"
+          ]
+        }
+      ],
+      "type": "org.hibernate.boot.models.annotations.internal.CreationTimestampAnnotation"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.hibernate.annotations.DynamicUpdate",
+            "org.hibernate.models.spi.ModelsContext"
+          ]
+        }
+      ],
+      "type": "org.hibernate.boot.models.annotations.internal.DynamicUpdateAnnotation"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "jakarta.persistence.Entity",
+            "org.hibernate.models.spi.ModelsContext"
+          ]
+        }
+      ],
+      "type": "org.hibernate.boot.models.annotations.internal.EntityJpaAnnotation"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "jakarta.persistence.GeneratedValue",
+            "org.hibernate.models.spi.ModelsContext"
+          ]
+        }
+      ],
+      "type": "org.hibernate.boot.models.annotations.internal.GeneratedValueJpaAnnotation"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "jakarta.persistence.IdClass",
+            "org.hibernate.models.spi.ModelsContext"
+          ]
+        }
+      ],
+      "type": "org.hibernate.boot.models.annotations.internal.IdClassJpaAnnotation"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "jakarta.persistence.Id",
+            "org.hibernate.models.spi.ModelsContext"
+          ]
+        }
+      ],
+      "type": "org.hibernate.boot.models.annotations.internal.IdJpaAnnotation"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "jakarta.persistence.MappedSuperclass",
+            "org.hibernate.models.spi.ModelsContext"
+          ]
+        }
+      ],
+      "type": "org.hibernate.boot.models.annotations.internal.MappedSuperclassJpaAnnotation"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "jakarta.persistence.Table",
+            "org.hibernate.models.spi.ModelsContext"
+          ]
+        }
+      ],
+      "type": "org.hibernate.boot.models.annotations.internal.TableJpaAnnotation"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "jakarta.persistence.Transient",
+            "org.hibernate.models.spi.ModelsContext"
+          ]
+        }
+      ],
+      "type": "org.hibernate.boot.models.annotations.internal.TransientJpaAnnotation"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.hibernate.annotations.Type",
+            "org.hibernate.models.spi.ModelsContext"
+          ]
+        }
+      ],
+      "type": "org.hibernate.boot.models.annotations.internal.TypeAnnotation"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.hibernate.annotations.UpdateTimestamp",
+            "org.hibernate.models.spi.ModelsContext"
+          ]
+        }
+      ],
+      "type": "org.hibernate.boot.models.annotations.internal.UpdateTimestampAnnotation"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ],
+      "type": "org.hibernate.cache.spi.SecondLevelCacheLogger_$logger"
+    },
+    {
+      "type": "org.hibernate.engine.extension.internal.ExtensionIntegrationServiceImpl"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ],
+      "type": "org.hibernate.engine.internal.SessionMetricsLogger_$logger"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ],
+      "type": "org.hibernate.engine.jdbc.JdbcLogging_$logger"
+    },
+    {
+      "methods": [
+        {
+          "name": "setJndiService",
+          "parameterTypes": [
+            "org.hibernate.engine.jndi.spi.JndiService"
+          ]
+        }
+      ],
+      "type": "org.hibernate.engine.jdbc.connections.internal.DataSourceConnectionProvider"
+    },
+    {
+      "type": "org.hibernate.engine.jdbc.internal.JdbcCoordinatorImpl"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ],
+      "type": "org.hibernate.engine.jdbc.spi.SQLExceptionLogging_$logger"
+    },
+    {
+      "type": "org.hibernate.engine.transaction.jta.platform.internal.StandardJtaPlatformResolver"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ],
+      "type": "org.hibernate.event.internal.EntityCopyLogging_$logger"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ],
+      "type": "org.hibernate.event.internal.EventListenerLogging_$logger"
+    },
+    {
+      "type": "org.hibernate.event.spi.PreFlushEventListener[]"
+    },
+    {
+      "type": "org.hibernate.generator.EventType[]"
+    },
+    {
+      "type": "org.hibernate.internal.AbstractSharedSessionContract"
+    },
+    {
+      "type": "org.hibernate.internal.NonContextualJdbcConnectionAccess"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ],
+      "type": "org.hibernate.internal.SessionFactoryLogging_$logger"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ],
+      "type": "org.hibernate.internal.SessionFactoryRegistryMessageLogger_$logger"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ],
+      "type": "org.hibernate.internal.SessionLogging_$logger"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ],
+      "type": "org.hibernate.internal.log.StatisticsLogger_$logger"
+    },
+    {
+      "type": "org.hibernate.internal.util.cache.InternalCacheFactoryImpl"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ],
+      "type": "org.hibernate.jpa.internal.JpaLogger_$logger"
+    },
+    {
+      "type": "org.hibernate.metamodel.model.domain.BasicDomainType"
+    },
+    {
+      "type": "org.hibernate.metamodel.model.domain.ReturnableType"
+    },
+    {
+      "type": "org.hibernate.metamodel.model.domain.SimpleDomainType"
+    },
+    {
+      "type": "org.hibernate.query.sqm.SqmBindableType"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ],
+      "type": "org.hibernate.resource.jdbc.internal.LogicalConnectionLogging_$logger"
+    },
+    {
+      "type": "org.hibernate.resource.jdbc.internal.LogicalConnectionManagedImpl"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ],
+      "type": "org.hibernate.resource.jdbc.internal.ResourceRegistryLogger_$logger"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ],
+      "type": "org.hibernate.resource.transaction.internal.SynchronizationLogging_$logger"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ],
+      "type": "org.hibernate.service.internal.ServiceLogger_$logger"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ],
+      "type": "org.hibernate.sql.model.ModelMutationLogging_$logger"
+    },
+    {
+      "type": "org.hibernate.temporal.internal.ChangesetCoordinatorImpl"
+    },
+    {
+      "type": "org.hibernate.type.BindableType"
+    },
+    {
+      "type": "org.hibernate.type.BindingContext"
+    },
+    {
+      "type": "org.hibernate.type.OutputableType"
+    },
+    {
+      "type": "org.hibernate.type.descriptor.WrapperOptions"
+    },
+    {
+      "type": "org.hibernate.validator.internal.util.logging.Messages_$bundle_en_US"
+    },
+    {
+      "type": "org.hibernate.validator.spi.bean.BeanProvider"
+    },
+    {
+      "type": "org.jooq.ConstructorPropertiesProvider"
+    },
+    {
+      "type": "org.jooq.CreateSequenceAsStep"
+    },
+    {
+      "type": "org.jooq.Decfloat[]"
+    },
+    {
+      "type": "org.jooq.DeleteConditionStep"
+    },
+    {
+      "type": "org.jooq.DropViewStep"
+    },
+    {
+      "type": "org.jooq.Row2"
+    },
+    {
+      "type": "org.jooq.SortField"
+    },
+    {
+      "type": "org.jooq.SubscriberProvider"
+    },
+    {
+      "type": "org.jooq.TransactionProperty"
+    },
+    {
+      "type": "org.jooq.impl.AnnotatedPojoMemberProvider"
+    },
+    {
+      "type": "org.jooq.impl.SQLDataTypes$ClickHouseDataType"
+    },
+    {
+      "type": "org.jspecify.annotations.Nullable"
+    },
+    {
+      "type": "org.osgi.framework.FrameworkUtil"
+    },
+    {
+      "type": "org.slf4j.helpers.Log4jLoggerFactory"
+    },
+    {
+      "type": "org.springdoc.core.configuration.SpringDocWebServerConfiguration$EmbeddedWebServerConfiguration"
+    },
+    {
+      "type": "org.springdoc.core.configuration.SpringDocWebServerConfiguration$EmbeddedWebServerConfiguration$SpringDocWebServerPortListener"
+    },
+    {
+      "type": "org.springdoc.core.configuration.SpringDocWebServerConfiguration$SpringDocWebServerContext"
+    },
+    {
+      "type": "org.springdoc.core.customizers.GlobalOperationCustomizerEditor"
+    },
+    {
+      "type": "org.springdoc.core.customizers.OperationCustomizerEditor"
+    },
+    {
+      "type": "org.springdoc.core.versions.SpringDocVersionStrategy"
+    },
+    {
+      "type": "org.springframework.beans.factory.SmartFactoryBean"
+    },
+    {
+      "type": "org.springframework.beans.factory.config.AutowireCapableBeanFactory"
+    },
+    {
+      "type": "org.springframework.boot.actuate.autoconfigure.endpoint.jackson.Jackson2EndpointAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.actuate.endpoint.ShowEditor"
+    },
+    {
+      "type": "org.springframework.boot.actuate.endpoint.jackson.EndpointJackson2ObjectMapper"
+    },
+    {
+      "type": "org.springframework.boot.actuate.endpoint.jackson.EndpointJsonMapper"
+    },
+    {
+      "type": "org.springframework.boot.actuate.info.BuildInfoContributor"
+    },
+    {
+      "type": "org.springframework.boot.actuate.info.Info$Builder"
+    },
+    {
+      "type": "org.springframework.boot.actuate.info.InfoPropertiesInfoContributor"
+    },
+    {
+      "type": "org.springframework.boot.actuate.info.InfoPropertiesInfoContributor$Mode"
+    },
+    {
+      "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnMissingFilterBean"
+    },
+    {
+      "type": "org.springframework.boot.autoconfigure.context.MessageSourceAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.autoconfigure.context.MessageSourceProperties"
+    },
+    {
+      "type": "org.springframework.boot.autoconfigure.context.ResourceBasedMessageSourceConfigurer"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.autoconfigure.preinitialize.BackgroundPreinitializingApplicationListener"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.autoconfigure.preinitialize.CharsetsBackgroundPreinitializer"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.autoconfigure.preinitialize.ConversionServiceBackgroundPreinitializer"
+    },
+    {
+      "type": "org.springframework.boot.autoconfigure.task.DefaultTaskSchedulerConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$ApplicationTaskExecutorAsyncConfigurer"
+    },
+    {
+      "type": "org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$TaskSchedulerConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.context.properties.ConfigurationPropertiesSource"
+    },
+    {
+      "type": "org.springframework.boot.context.properties.migrator.PropertiesMigrationListener$Fail"
+    },
+    {
+      "type": "org.springframework.boot.data.autoconfigure.metrics.DataMetricsProperties"
+    },
+    {
+      "type": "org.springframework.boot.data.autoconfigure.metrics.DataMetricsProperties$Repository"
+    },
+    {
+      "type": "org.springframework.boot.data.autoconfigure.metrics.DataRepositoryMetricsAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.data.autoconfigure.metrics.MetricsRepositoryMethodInvocationListenerBeanPostProcessor"
+    },
+    {
+      "type": "org.springframework.boot.data.autoconfigure.web.DataWebAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.data.autoconfigure.web.DataWebProperties"
+    },
+    {
+      "type": "org.springframework.boot.data.autoconfigure.web.DataWebProperties$Pageable"
+    },
+    {
+      "type": "org.springframework.boot.data.autoconfigure.web.DataWebProperties$Sort"
+    },
+    {
+      "type": "org.springframework.boot.data.metrics.DefaultRepositoryTagsProvider"
+    },
+    {
+      "type": "org.springframework.boot.data.metrics.MetricsRepositoryMethodInvocationListener"
+    },
+    {
+      "type": "org.springframework.boot.data.metrics.RepositoryTagsProvider"
+    },
+    {
+      "type": "org.springframework.boot.flyway.autoconfigure.FlywayAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.flyway.autoconfigure.FlywayAutoConfiguration$FlywayConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.flyway.autoconfigure.FlywayAutoConfiguration$FlywayConfiguration$PostgresqlConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.flyway.autoconfigure.FlywayAutoConfiguration$PostgresqlFlywayConfigurationCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.flyway.autoconfigure.FlywayAutoConfiguration$PropertiesFlywayConnectionDetails"
+    },
+    {
+      "type": "org.springframework.boot.flyway.autoconfigure.FlywayAutoConfiguration$StringOrNumberToMigrationVersionConverter"
+    },
+    {
+      "type": "org.springframework.boot.flyway.autoconfigure.FlywayConfigurationCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.flyway.autoconfigure.FlywayConnectionDetails"
+    },
+    {
+      "type": "org.springframework.boot.flyway.autoconfigure.FlywayDataSource"
+    },
+    {
+      "type": "org.springframework.boot.flyway.autoconfigure.FlywayMigrationInitializer"
+    },
+    {
+      "methods": [
+        {
+          "name": "getLocations",
+          "parameterTypes": []
+        },
+        {
+          "name": "setLocations",
+          "parameterTypes": [
+            "java.util.List"
+          ]
+        },
+        {
+          "name": "setOutOfOrder",
+          "parameterTypes": [
+            "boolean"
+          ]
+        }
+      ],
+      "type": "org.springframework.boot.flyway.autoconfigure.FlywayProperties"
+    },
+    {
+      "type": "org.springframework.boot.flyway.autoconfigure.FlywayProperties$Oracle"
+    },
+    {
+      "type": "org.springframework.boot.flyway.autoconfigure.FlywayProperties$Postgresql"
+    },
+    {
+      "type": "org.springframework.boot.flyway.autoconfigure.FlywayProperties$Sqlserver"
+    },
+    {
+      "type": "org.springframework.boot.flyway.autoconfigure.FlywaySchemaManagementProvider"
+    },
+    {
+      "type": "org.springframework.boot.flyway.autoconfigure.NativeImageResourceProviderCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.flyway.autoconfigure.ResourceProviderCustomizer"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.freemarker.autoconfigure.FreeMarkerTemplateAvailabilityProvider"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.groovy.template.autoconfigure.GroovyTemplateAvailabilityProvider"
+    },
+    {
+      "type": "org.springframework.boot.health.actuate.endpoint.AdditionalHealthEndpointPath"
+    },
+    {
+      "type": "org.springframework.boot.health.actuate.endpoint.CompositeHealthDescriptor"
+    },
+    {
+      "type": "org.springframework.boot.health.actuate.endpoint.Contributor"
+    },
+    {
+      "type": "org.springframework.boot.health.actuate.endpoint.HealthDescriptor"
+    },
+    {
+      "type": "org.springframework.boot.health.actuate.endpoint.HealthEndpoint"
+    },
+    {
+      "type": "org.springframework.boot.health.actuate.endpoint.HealthEndpointGroup"
+    },
+    {
+      "type": "org.springframework.boot.health.actuate.endpoint.HealthEndpointGroups"
+    },
+    {
+      "type": "org.springframework.boot.health.actuate.endpoint.HealthEndpointGroupsPostProcessor"
+    },
+    {
+      "type": "org.springframework.boot.health.actuate.endpoint.HealthEndpointSupport"
+    },
+    {
+      "type": "org.springframework.boot.health.actuate.endpoint.HealthEndpointSupport$GroupMatch"
+    },
+    {
+      "type": "org.springframework.boot.health.actuate.endpoint.HealthEndpointSupport$Result"
+    },
+    {
+      "type": "org.springframework.boot.health.actuate.endpoint.HealthEndpointWebExtension"
+    },
+    {
+      "type": "org.springframework.boot.health.actuate.endpoint.HttpCodeStatusMapper"
+    },
+    {
+      "type": "org.springframework.boot.health.actuate.endpoint.SimpleHttpCodeStatusMapper"
+    },
+    {
+      "type": "org.springframework.boot.health.actuate.endpoint.SimpleStatusAggregator"
+    },
+    {
+      "type": "org.springframework.boot.health.actuate.endpoint.StatusAggregator"
+    },
+    {
+      "type": "org.springframework.boot.health.application.AvailabilityStateHealthIndicator"
+    },
+    {
+      "type": "org.springframework.boot.health.application.AvailabilityStateHealthIndicator$StatusMappings"
+    },
+    {
+      "type": "org.springframework.boot.health.application.DiskSpaceHealthIndicator"
+    },
+    {
+      "type": "org.springframework.boot.health.application.LivenessStateHealthIndicator"
+    },
+    {
+      "type": "org.springframework.boot.health.application.ReadinessStateHealthIndicator"
+    },
+    {
+      "type": "org.springframework.boot.health.application.SslHealthIndicator"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.actuate.endpoint.AutoConfiguredHealthEndpointGroups"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.actuate.endpoint.AvailabilityProbesAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.actuate.endpoint.AvailabilityProbesHealthEndpointGroups"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.actuate.endpoint.AvailabilityProbesHealthEndpointGroupsPostProcessor"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.actuate.endpoint.GroupsHealthContributorNameValidator"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.actuate.endpoint.HealthEndpointAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.actuate.endpoint.HealthEndpointConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.actuate.endpoint.HealthEndpointConfiguration$HealthEndpointGroupsBeanPostProcessor"
+    },
+    {
+      "methods": [
+        {
+          "name": "getGroup",
+          "parameterTypes": []
+        },
+        {
+          "name": "setShowDetails",
+          "parameterTypes": [
+            "org.springframework.boot.actuate.endpoint.Show"
+          ]
+        }
+      ],
+      "type": "org.springframework.boot.health.autoconfigure.actuate.endpoint.HealthEndpointProperties"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        },
+        {
+          "name": "getInclude",
+          "parameterTypes": []
+        },
+        {
+          "name": "setInclude",
+          "parameterTypes": [
+            "java.util.Set"
+          ]
+        }
+      ],
+      "type": "org.springframework.boot.health.autoconfigure.actuate.endpoint.HealthEndpointProperties$Group"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.actuate.endpoint.HealthEndpointProperties$Logging"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.actuate.endpoint.HealthEndpointWebExtensionConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.actuate.endpoint.HealthProperties"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.actuate.endpoint.HealthProperties$Status"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.application.AvailabilityHealthContributorAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.application.DiskSpaceHealthContributorAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.application.DiskSpaceHealthIndicatorProperties"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.application.SslHealthContributorAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.application.SslHealthIndicatorProperties"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.contributor.ConditionalOnEnabledHealthIndicator"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.contributor.HealthContributorAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.contributor.HealthContributorMembershipValidator"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.contributor.HealthContributorMembershipValidator$Members"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.registry.HealthContributorRegistryAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.health.autoconfigure.registry.HealthContributorRegistryAutoConfiguration$ReactiveHealthContributorRegistryConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.health.contributor.AbstractHealthIndicator"
+    },
+    {
+      "type": "org.springframework.boot.health.contributor.Health"
+    },
+    {
+      "type": "org.springframework.boot.health.contributor.Health$Builder"
+    },
+    {
+      "type": "org.springframework.boot.health.contributor.HealthContributor"
+    },
+    {
+      "type": "org.springframework.boot.health.contributor.HealthContributors"
+    },
+    {
+      "type": "org.springframework.boot.health.contributor.HealthContributors$Entry"
+    },
+    {
+      "type": "org.springframework.boot.health.contributor.HealthIndicator"
+    },
+    {
+      "type": "org.springframework.boot.health.contributor.PingHealthIndicator"
+    },
+    {
+      "type": "org.springframework.boot.health.contributor.ReactiveHealthContributor"
+    },
+    {
+      "type": "org.springframework.boot.health.contributor.ReactiveHealthContributors"
+    },
+    {
+      "type": "org.springframework.boot.health.contributor.ReactiveHealthContributors$Entry"
+    },
+    {
+      "type": "org.springframework.boot.health.contributor.Status"
+    },
+    {
+      "type": "org.springframework.boot.health.registry.AbstractRegistry"
+    },
+    {
+      "type": "org.springframework.boot.health.registry.DefaultHealthContributorRegistry"
+    },
+    {
+      "type": "org.springframework.boot.health.registry.DefaultReactiveHealthContributorRegistry"
+    },
+    {
+      "type": "org.springframework.boot.health.registry.HealthContributorNameValidator"
+    },
+    {
+      "type": "org.springframework.boot.health.registry.HealthContributorRegistry"
+    },
+    {
+      "type": "org.springframework.boot.health.registry.ReactiveHealthContributorRegistry"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.hibernate.SpringImplicitNamingStrategy"
+    },
+    {
+      "type": "org.springframework.boot.hibernate.autoconfigure.HibernateJpaAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.hibernate.autoconfigure.HibernateJpaConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.hibernate.autoconfigure.HibernateProperties"
+    },
+    {
+      "type": "org.springframework.boot.hibernate.autoconfigure.HibernateProperties$Naming"
+    },
+    {
+      "type": "org.springframework.boot.hibernate.autoconfigure.HibernatePropertiesCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.hibernate.autoconfigure.HibernateSettings"
+    },
+    {
+      "type": "org.springframework.boot.http.client.HttpCookieHandling"
+    },
+    {
+      "type": "org.springframework.boot.http.client.InetAddressFilter"
+    },
+    {
+      "type": "org.springframework.boot.http.client.autoconfigure.ClientHttpRequestFactoryBuilderCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.http.client.autoconfigure.HttpClientAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.http.client.autoconfigure.HttpClientProperties"
+    },
+    {
+      "type": "org.springframework.boot.http.client.autoconfigure.HttpClientSettingsProperties"
+    },
+    {
+      "type": "org.springframework.boot.http.client.autoconfigure.HttpClientSettingsProperties$Ssl"
+    },
+    {
+      "type": "org.springframework.boot.http.client.autoconfigure.HttpClientsProperties"
+    },
+    {
+      "type": "org.springframework.boot.http.client.autoconfigure.imperative.ImperativeHttpClientAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.http.client.autoconfigure.imperative.ImperativeHttpClientsProperties"
+    },
+    {
+      "type": "org.springframework.boot.http.client.autoconfigure.imperative.ImperativeHttpClientsProperties$Factory"
+    },
+    {
+      "type": "org.springframework.boot.http.client.autoconfigure.metrics.HttpClientMetricsAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.http.client.autoconfigure.reactive.ClientHttpConnectorBuilderCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.http.client.autoconfigure.reactive.ReactiveHttpClientAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.http.client.autoconfigure.reactive.ReactiveHttpClientsProperties"
+    },
+    {
+      "type": "org.springframework.boot.http.client.autoconfigure.reactive.ReactiveHttpClientsProperties$Connector"
+    },
+    {
+      "type": "org.springframework.boot.http.client.autoconfigure.service.HttpServiceClientProperties"
+    },
+    {
+      "type": "org.springframework.boot.http.client.autoconfigure.service.HttpServiceClientPropertiesAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.http.converter.autoconfigure.ClientHttpMessageConvertersCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.http.converter.autoconfigure.DefaultClientHttpMessageConvertersCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.http.converter.autoconfigure.DefaultServerHttpMessageConvertersCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersAutoConfiguration$StringHttpMessageConverterConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersAutoConfiguration$StringHttpMessageConvertersCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersProperties"
+    },
+    {
+      "type": "org.springframework.boot.http.converter.autoconfigure.Jackson2HttpMessageConvertersConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.http.converter.autoconfigure.Jackson2HttpMessageConvertersConfiguration$Jackson2JsonMessageConvertersCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.http.converter.autoconfigure.Jackson2HttpMessageConvertersConfiguration$MappingJackson2HttpMessageConverterConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.http.converter.autoconfigure.JacksonHttpMessageConvertersConfiguration"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.http.converter.autoconfigure.MessageConverterBackgroundPreinitializer"
+    },
+    {
+      "type": "org.springframework.boot.http.converter.autoconfigure.ServerHttpMessageConvertersCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.info.GitProperties$Coercer"
+    },
+    {
+      "type": "org.springframework.boot.info.InfoProperties"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.integration.autoconfigure.IntegrationPropertiesEnvironmentPostProcessor"
+    },
+    {
+      "type": "org.springframework.boot.integration.autoconfigure.metrics.IntegrationMetricsAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jackson.JacksonComponent$Scope"
+    },
+    {
+      "type": "org.springframework.boot.jackson.JacksonComponentModule"
+    },
+    {
+      "type": "org.springframework.boot.jackson.JacksonMixinModule"
+    },
+    {
+      "type": "org.springframework.boot.jackson.JacksonMixinModuleEntries"
+    },
+    {
+      "type": "org.springframework.boot.jackson.JacksonMixinModuleEntries$Builder"
+    },
+    {
+      "type": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$AbstractFactoryBuilderCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$AbstractMapperBuilderCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JacksonJsonCustomizerConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JacksonJsonCustomizerConfiguration$StandardJsonFactoryBuilderCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JacksonJsonCustomizerConfiguration$StandardJsonMapperBuilderCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JacksonMixinConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JsonProblemDetailsConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JsonProblemDetailsConfiguration$ProblemDetailJsonMapperBuilderCustomizer"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.jackson.autoconfigure.JacksonBackgroundPreinitializer"
+    },
+    {
+      "type": "org.springframework.boot.jackson.autoconfigure.JacksonProperties"
+    },
+    {
+      "type": "org.springframework.boot.jackson.autoconfigure.JacksonProperties$ConstructorDetectorStrategy"
+    },
+    {
+      "type": "org.springframework.boot.jackson.autoconfigure.JacksonProperties$Datatype"
+    },
+    {
+      "type": "org.springframework.boot.jackson.autoconfigure.JacksonProperties$Factory"
+    },
+    {
+      "type": "org.springframework.boot.jackson.autoconfigure.JacksonProperties$Factory$Constraints$Read"
+    },
+    {
+      "type": "org.springframework.boot.jackson.autoconfigure.JacksonProperties$Factory$Constraints$Write"
+    },
+    {
+      "type": "org.springframework.boot.jackson.autoconfigure.JacksonProperties$Json"
+    },
+    {
+      "type": "org.springframework.boot.jackson.autoconfigure.JsonFactoryBuilderCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.jackson.autoconfigure.JsonMapperBuilderCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.jackson2.JsonComponent$Scope"
+    },
+    {
+      "type": "org.springframework.boot.jackson2.JsonComponentModule"
+    },
+    {
+      "type": "org.springframework.boot.jackson2.JsonMixinModule"
+    },
+    {
+      "type": "org.springframework.boot.jackson2.JsonMixinModuleEntries"
+    },
+    {
+      "type": "org.springframework.boot.jackson2.JsonMixinModuleEntries$Builder"
+    },
+    {
+      "type": "org.springframework.boot.jackson2.autoconfigure.Jackson2AutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jackson2.autoconfigure.Jackson2AutoConfiguration$Jackson2ObjectMapperBuilderCustomizerConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jackson2.autoconfigure.Jackson2AutoConfiguration$Jackson2ObjectMapperBuilderCustomizerConfiguration$StandardJackson2ObjectMapperBuilderCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.jackson2.autoconfigure.Jackson2AutoConfiguration$JacksonMixinConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jackson2.autoconfigure.Jackson2AutoConfiguration$JacksonObjectMapperBuilderConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jackson2.autoconfigure.Jackson2AutoConfiguration$JacksonObjectMapperConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jackson2.autoconfigure.Jackson2AutoConfiguration$ParameterNamesModuleConfiguration"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.jackson2.autoconfigure.Jackson2BackgroundPreinitializer"
+    },
+    {
+      "type": "org.springframework.boot.jackson2.autoconfigure.Jackson2ObjectMapperBuilderCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.jackson2.autoconfigure.Jackson2Properties"
+    },
+    {
+      "type": "org.springframework.boot.jackson2.autoconfigure.Jackson2Properties$ConstructorDetectorStrategy"
+    },
+    {
+      "type": "org.springframework.boot.jackson2.autoconfigure.Jackson2Properties$Datatype"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.ApplicationDataSourceScriptDatabaseInitializer"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.DataSourceAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.DataSourceAutoConfiguration$PooledDataSourceConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.DataSourceConfiguration$Hikari"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.DataSourceInitializationAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.DataSourcePoolMetadataProvidersConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration"
+    },
+    {
+      "methods": [
+        {
+          "name": "setPassword",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "setUrl",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "setUsername",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ],
+      "type": "org.springframework.boot.jdbc.autoconfigure.DataSourceProperties"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.DataSourceProperties$Xa"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.DataSourceTransactionManagerAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.DataSourceTransactionManagerAutoConfiguration$JdbcTransactionManagerConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.HikariJdbcConnectionDetailsBeanPostProcessor"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.JdbcClientAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.JdbcConnectionDetails"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.JdbcProperties"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.JdbcProperties$Template"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.JdbcTemplateAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.JdbcTemplateConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.NamedParameterJdbcTemplateConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.PropertiesJdbcConnectionDetails"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.health.DataSourceHealthContributorAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.health.DataSourceHealthIndicatorProperties"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.metrics.DataSourcePoolMetricsAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.metrics.DataSourcePoolMetricsAutoConfiguration$DataSourcePoolMetadataMetricsConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.metrics.DataSourcePoolMetricsAutoConfiguration$DataSourcePoolMetadataMetricsConfiguration$DataSourcePoolMetadataMeterBinder"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.metrics.DataSourcePoolMetricsAutoConfiguration$HikariDataSourceMetricsConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.autoconfigure.metrics.DataSourcePoolMetricsAutoConfiguration$HikariDataSourceMetricsConfiguration$HikariDataSourceMeterBinder"
+    },
+    {
+      "type": "org.springframework.boot.jdbc.health.DataSourceHealthIndicator"
+    },
+    {
+      "type": "org.springframework.boot.jooq.autoconfigure.DefaultConfigurationCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.jooq.autoconfigure.DefaultExceptionTranslatorExecuteListener"
+    },
+    {
+      "type": "org.springframework.boot.jooq.autoconfigure.ExceptionTranslatorExecuteListener"
+    },
+    {
+      "type": "org.springframework.boot.jooq.autoconfigure.JooqAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jooq.autoconfigure.JooqProperties"
+    },
+    {
+      "type": "org.springframework.boot.jooq.autoconfigure.SpringTransactionProvider"
+    },
+    {
+      "type": "org.springframework.boot.jpa.EntityManagerFactoryBuilder"
+    },
+    {
+      "type": "org.springframework.boot.jpa.EntityManagerFactoryBuilder$Builder"
+    },
+    {
+      "type": "org.springframework.boot.jpa.autoconfigure.EntityManagerFactoryBuilderCustomizer"
+    },
+    {
+      "methods": [
+        {
+          "name": "entityManagerFactory",
+          "parameterTypes": [
+            "org.springframework.boot.jpa.EntityManagerFactoryBuilder",
+            "org.springframework.orm.jpa.persistenceunit.PersistenceManagedTypes"
+          ]
+        },
+        {
+          "name": "entityManagerFactoryBuilder",
+          "parameterTypes": [
+            "org.springframework.orm.jpa.JpaVendorAdapter",
+            "org.springframework.beans.factory.ObjectProvider",
+            "org.springframework.beans.factory.ObjectProvider",
+            "org.springframework.beans.factory.ListableBeanFactory"
+          ]
+        },
+        {
+          "name": "jpaVendorAdapter",
+          "parameterTypes": []
+        },
+        {
+          "name": "transactionManager",
+          "parameterTypes": [
+            "org.springframework.beans.factory.ObjectProvider"
+          ]
+        }
+      ],
+      "type": "org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration$1"
+    },
+    {
+      "type": "org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$PersistenceManagedTypesConfiguration"
+    },
+    {
+      "methods": [
+        {
+          "name": "setDatabasePlatform",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ],
+      "type": "org.springframework.boot.jpa.autoconfigure.JpaProperties"
+    },
+    {
+      "type": "org.springframework.boot.jpa.autoconfigure.JpaProperties$Bootstrap"
+    },
+    {
+      "type": "org.springframework.boot.loader.net.protocol.https.Handler"
+    },
+    {
+      "type": "org.springframework.boot.logging.log4j2.SpringBootPropertySource"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.MaximumAllowableTagsMeterFilter"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.actuate.endpoint.MetricsEndpoint"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.actuate.endpoint.MetricsEndpoint$MetricDescriptor"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.actuate.endpoint.MetricsEndpoint$MetricNamesDescriptor"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.CompositeMeterRegistryAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.MeterRegistryCloser"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.MeterRegistryCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.MeterRegistryPostProcessor"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.MetricsAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.MetricsEndpointAutoConfiguration"
+    },
+    {
+      "methods": [
+        {
+          "name": "getTags",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.MetricsProperties"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.MetricsProperties$Distribution"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.MetricsProperties$Observations"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.MetricsProperties$System"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.MetricsProperties$Web"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.PropertiesMeterFilter"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.ServiceLevelObjectiveBoundary"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.export.ConditionalOnEnabledMetricsExport"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.export.prometheus.PrometheusMetricsExportAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.export.prometheus.PrometheusMetricsExportAutoConfiguration$PrometheusScrapeEndpointConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.export.prometheus.PrometheusOutputFormat"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.export.prometheus.PrometheusProperties"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.export.prometheus.PrometheusProperties$Pushgateway"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.export.prometheus.PrometheusPropertiesConfigAdapter"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.export.prometheus.PrometheusScrapeEndpoint"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.export.properties.PropertiesConfigAdapter"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.export.properties.PropertiesConfigAdapter$Fallback"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.export.properties.PropertiesConfigAdapter$Getter"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.export.properties.PropertiesConfigAdapter$RequiredFallback"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.jvm.JvmMetricsAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.logging.logback.LogbackMetricsAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.ssl.SslMeterBinder"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.ssl.SslMetricsAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.startup.StartupTimeMetricsListenerAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.system.SystemMetricsAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.autoconfigure.task.TaskExecutorMetricsAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.startup.StartupTimeMetricsListener"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.metrics.system.DiskSpaceMetricsBinder"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.observation.autoconfigure.ObservationAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.observation.autoconfigure.ObservationHandlerGroup"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.observation.autoconfigure.ObservationProperties"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.observation.autoconfigure.ObservationProperties$Http"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.observation.autoconfigure.ObservationRegistryConfigurer"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.observation.autoconfigure.ObservationRegistryPostProcessor"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.observation.autoconfigure.PropertiesObservationFilterPredicate"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.observation.autoconfigure.ScheduledTasksObservationAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.observation.autoconfigure.ScheduledTasksObservationAutoConfiguration$ObservabilitySchedulingConfigurer"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.observation.autoconfigure.SpelValueExpressionResolver"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.observation.autoconfigure.condition.ConditionalOnSemanticConventions"
+    },
+    {
+      "type": "org.springframework.boot.micrometer.observation.autoconfigure.condition.SemanticConventions"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.micrometer.tracing.autoconfigure.LogCorrelationEnvironmentPostProcessor"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.micrometer.tracing.opentelemetry.autoconfigure.OpenTelemetryEventPublisherBeansApplicationListener"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.mustache.autoconfigure.MustacheTemplateAvailabilityProvider"
+    },
+    {
+      "type": "org.springframework.boot.netty.autoconfigure.NettyAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.netty.autoconfigure.NettyProperties"
+    },
+    {
+      "type": "org.springframework.boot.netty.autoconfigure.NettyProperties$LeakDetection"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.springframework.boot.logging.DeferredLogFactory"
+          ]
+        }
+      ],
+      "type": "org.springframework.boot.opentelemetry.autoconfigure.OpenTelemetryEnvironmentVariableEnvironmentPostProcessor"
+    },
+    {
+      "type": "org.springframework.boot.persistence.autoconfigure.EntityScan"
+    },
+    {
+      "type": "org.springframework.boot.persistence.autoconfigure.EntityScanPackages"
+    },
+    {
+      "type": "org.springframework.boot.persistence.autoconfigure.PersistenceExceptionTranslationAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.reactor.autoconfigure.ReactorAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.reactor.autoconfigure.ReactorProperties"
+    },
+    {
+      "type": "org.springframework.boot.reactor.autoconfigure.ReactorProperties$ContextPropagationMode"
+    },
+    {
+      "type": "org.springframework.boot.restclient.RestClientCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.restclient.RestTemplateBuilder"
+    },
+    {
+      "type": "org.springframework.boot.restclient.RestTemplateCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.restclient.autoconfigure.AutoConfiguredRestClientSsl"
+    },
+    {
+      "type": "org.springframework.boot.restclient.autoconfigure.HttpMessageConvertersRestClientCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.restclient.autoconfigure.RestClientAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.restclient.autoconfigure.RestClientAutoConfiguration$HttpMessageConvertersConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.restclient.autoconfigure.RestClientBuilderConfigurer"
+    },
+    {
+      "type": "org.springframework.boot.restclient.autoconfigure.RestClientObservationAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.restclient.autoconfigure.RestClientSsl"
+    },
+    {
+      "type": "org.springframework.boot.restclient.autoconfigure.RestTemplateAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.restclient.autoconfigure.RestTemplateBuilderConfigurer"
+    },
+    {
+      "type": "org.springframework.boot.restclient.autoconfigure.RestTemplateObservationAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.restclient.observation.ObservationRestClientCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.restclient.observation.ObservationRestTemplateCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.servlet.autoconfigure.HttpEncodingAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.servlet.autoconfigure.MultipartAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.servlet.autoconfigure.MultipartProperties"
+    },
+    {
+      "type": "org.springframework.boot.servlet.autoconfigure.ServletEncodingProperties"
+    },
+    {
+      "type": "org.springframework.boot.servlet.autoconfigure.ServletEncodingProperties$HttpMessageType"
+    },
+    {
+      "type": "org.springframework.boot.servlet.autoconfigure.actuate.web.ManagementServletContext"
+    },
+    {
+      "type": "org.springframework.boot.servlet.autoconfigure.actuate.web.ServletEndpointManagementContextConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.servlet.autoconfigure.actuate.web.ServletManagementContextAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.servlet.filter.OrderedCharacterEncodingFilter"
+    },
+    {
+      "type": "org.springframework.boot.servlet.filter.OrderedFilter"
+    },
+    {
+      "type": "org.springframework.boot.sql.autoconfigure.init.ApplicationScriptDatabaseInitializer"
+    },
+    {
+      "type": "org.springframework.boot.sql.autoconfigure.init.ConditionalOnSqlInitialization"
+    },
+    {
+      "type": "org.springframework.boot.sql.autoconfigure.init.SqlInitializationProperties"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.support.AnsiOutputApplicationListener"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.support.EnvironmentPostProcessorApplicationListener"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.springframework.boot.logging.DeferredLogFactory"
+          ]
+        }
+      ],
+      "type": "org.springframework.boot.support.RandomValuePropertySourceEnvironmentPostProcessor"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.support.SpringApplicationJsonEnvironmentPostProcessor"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.support.SystemEnvironmentPropertySourceEnvironmentPostProcessor"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.thymeleaf.autoconfigure.ThymeleafTemplateAvailabilityProvider"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.ConfigurableTomcatWebServerFactory"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.RemoteIp"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.SslConnectorCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.TomcatConnectorCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.TomcatContextCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.TomcatEmbeddedContext"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.TomcatProtocolHandlerCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.TomcatServerCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.TomcatWebServer"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.TomcatWebServerFactory"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.tomcat.autoconfigure.TomcatBackgroundPreinitializer"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.autoconfigure.TomcatServerProperties"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.autoconfigure.TomcatServerProperties$Accesslog"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.autoconfigure.TomcatServerProperties$Mbeanregistry"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.autoconfigure.TomcatServerProperties$Remoteip"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.autoconfigure.TomcatServerProperties$Resource"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.autoconfigure.TomcatServerProperties$Servlet"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.autoconfigure.TomcatServerProperties$Threads"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.autoconfigure.TomcatServerProperties$UseApr"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.autoconfigure.TomcatVirtualThreadsWebServerFactoryCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.autoconfigure.TomcatWebServerConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.autoconfigure.TomcatWebServerConfiguration$TomcatWebSocketConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.autoconfigure.TomcatWebServerFactoryCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.autoconfigure.WebSocketTomcatWebServerFactoryCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.autoconfigure.metrics.TomcatMetricsAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.autoconfigure.servlet.TomcatServletWebServerAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.autoconfigure.servlet.TomcatServletWebServerFactoryCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.metrics.TomcatMetricsBinder"
+    },
+    {
+      "type": "org.springframework.boot.tomcat.servlet.TomcatServletWebServerFactory"
+    },
+    {
+      "type": "org.springframework.boot.transaction.autoconfigure.ExecutionListenersTransactionManagerCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.transaction.autoconfigure.TransactionAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.transaction.autoconfigure.TransactionAutoConfiguration$TransactionTemplateConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.transaction.autoconfigure.TransactionManagerCustomizationAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.transaction.autoconfigure.TransactionManagerCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.transaction.autoconfigure.TransactionManagerCustomizers"
+    },
+    {
+      "type": "org.springframework.boot.transaction.autoconfigure.TransactionProperties"
+    },
+    {
+      "type": "org.springframework.boot.transaction.jta.autoconfigure.JtaAutoConfiguration"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.validation.autoconfigure.JakartaValidationBackgroundPreinitializer"
+    },
+    {
+      "type": "org.springframework.boot.validation.autoconfigure.ValidationAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.validation.autoconfigure.ValidationConfigurationCustomizer"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.web.context.reactive.FilteredReactiveWebContextResourceFilePathResolver"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.web.context.servlet.ServletContextResourceFilePathResolver"
+    },
+    {
+      "type": "org.springframework.boot.web.error.ErrorPage"
+    },
+    {
+      "type": "org.springframework.boot.web.error.ErrorPageRegistrar"
+    },
+    {
+      "type": "org.springframework.boot.web.error.ErrorPageRegistry"
+    },
+    {
+      "type": "org.springframework.boot.web.server.AbstractConfigurableWebServerFactory$TempDirs"
+    },
+    {
+      "type": "org.springframework.boot.web.server.ForwardedRequestHeaders"
+    },
+    {
+      "type": "org.springframework.boot.web.server.autoconfigure.ConditionalOnForwardedHeaderStrategy"
+    },
+    {
+      "methods": [
+        {
+          "name": "setPort",
+          "parameterTypes": [
+            "java.lang.Integer"
+          ]
+        }
+      ],
+      "type": "org.springframework.boot.web.server.autoconfigure.ServerProperties"
+    },
+    {
+      "type": "org.springframework.boot.web.server.autoconfigure.ServerProperties$ForwardHeadersStrategy"
+    },
+    {
+      "type": "org.springframework.boot.web.server.autoconfigure.ServerProperties$Reactive"
+    },
+    {
+      "type": "org.springframework.boot.web.server.autoconfigure.ServerProperties$Request"
+    },
+    {
+      "type": "org.springframework.boot.web.server.autoconfigure.ServerProperties$Servlet"
+    },
+    {
+      "type": "org.springframework.boot.web.server.autoconfigure.servlet.ForwardedHeaderFilterCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.web.server.autoconfigure.servlet.ServletWebServerConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.web.server.autoconfigure.servlet.ServletWebServerFactoryCustomizer"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.web.server.context.ServerPortInfoApplicationContextInitializer"
+    },
+    {
+      "type": "org.springframework.boot.web.server.context.WebServerInitializedEvent"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.web.server.reactive.context.ReactiveWebServerApplicationContextFactory"
+    },
+    {
+      "type": "org.springframework.boot.web.server.servlet.ConfigurableServletWebServerFactory"
+    },
+    {
+      "type": "org.springframework.boot.web.server.servlet.CookieSameSiteSupplier"
+    },
+    {
+      "type": "org.springframework.boot.web.server.servlet.Jsp"
+    },
+    {
+      "type": "org.springframework.boot.web.server.servlet.ServletWebServerFactory"
+    },
+    {
+      "type": "org.springframework.boot.web.server.servlet.ServletWebServerSettings"
+    },
+    {
+      "type": "org.springframework.boot.web.server.servlet.Session"
+    },
+    {
+      "type": "org.springframework.boot.web.server.servlet.WebListenerRegistrar"
+    },
+    {
+      "type": "org.springframework.boot.web.server.servlet.WebListenerRegistry"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContextFactory"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.webflux.WebFluxWebApplicationTypeDeducer"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.webmvc.WebMvcWebApplicationTypeDeducer"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.actuate.endpoint.web.AbstractWebMvcEndpointHandlerMapping"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.actuate.endpoint.web.AbstractWebMvcEndpointHandlerMapping$CatchAllHandler"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.actuate.endpoint.web.AbstractWebMvcEndpointHandlerMapping$LinksHandler"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.actuate.endpoint.web.AbstractWebMvcEndpointHandlerMapping$OperationHandler"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.actuate.endpoint.web.AbstractWebMvcEndpointHandlerMapping$ServletWebOperation"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.actuate.endpoint.web.AdditionalHealthEndpointPathsWebMvcHandlerMapping"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.actuate.endpoint.web.ControllerEndpointHandlerMapping"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.actuate.endpoint.web.WebMvcEndpointHandlerMapping"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.actuate.endpoint.web.WebMvcEndpointHandlerMapping$WebMvcLinksHandler"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.DispatcherServletAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.DispatcherServletAutoConfiguration$DispatcherServletConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.DispatcherServletAutoConfiguration$DispatcherServletRegistrationConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.DispatcherServletPath"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.DispatcherServletRegistrationBean"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.boot.webmvc.autoconfigure.JspTemplateAvailabilityProvider"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.WebMvcObservationAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.WebMvcObservationAutoConfiguration$MeterFilterConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.WebMvcObservationAutoConfiguration$ServerRequestObservationConventionConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.WebMvcProperties"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.WebMvcProperties$Apiversion"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.WebMvcProperties$Async"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.WebMvcProperties$Contentnegotiation"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.WebMvcProperties$Format"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.WebMvcProperties$Pathmatch"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.WebMvcProperties$Problemdetails"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.WebMvcProperties$Servlet"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.WebMvcProperties$View"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.actuate.endpoint.web.WebMvcHealthEndpointExtensionAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.actuate.web.WebMvcEndpointManagementContextConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.actuate.web.WebMvcEndpointManagementContextConfiguration$EndpointJackson2ObjectMapperWebMvcConfigurer"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.actuate.web.WebMvcEndpointManagementContextConfiguration$EndpointJsonMapperWebMvcConfigurer"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.actuate.web.WebMvcEndpointManagementContextConfiguration$HealthConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.error.AbstractErrorController"
+    },
+    {
+      "methods": [
+        {
+          "name": "error",
+          "parameterTypes": [
+            "jakarta.servlet.http.HttpServletRequest"
+          ]
+        }
+      ],
+      "type": "org.springframework.boot.webmvc.autoconfigure.error.BasicErrorController"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.error.DefaultErrorViewResolver"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.error.ErrorMvcAutoConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.error.ErrorMvcAutoConfiguration$DefaultErrorViewResolverConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.error.ErrorMvcAutoConfiguration$ErrorPageCustomizer"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.error.ErrorMvcAutoConfiguration$PreserveErrorControllerTargetClassPostProcessor"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.error.ErrorMvcAutoConfiguration$StaticView"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.error.ErrorMvcAutoConfiguration$WhitelabelErrorViewConfiguration"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.autoconfigure.error.ErrorViewResolver"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.error.DefaultErrorAttributes"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.error.ErrorAttributes"
+    },
+    {
+      "type": "org.springframework.boot.webmvc.error.ErrorController"
+    },
+    {
+      "type": "org.springframework.context.event.EventListenerFactory"
+    },
+    {
+      "type": "org.springframework.context.support.AbstractResourceBasedMessageSource"
+    },
+    {
+      "type": "org.springframework.context.support.DefaultLifecycleProcessor$StartMode"
+    },
+    {
+      "type": "org.springframework.context.support.DefaultLifecycleProcessor$StopMode"
+    },
+    {
+      "type": "org.springframework.context.support.ResourceBundleMessageSource"
+    },
+    {
+      "type": "org.springframework.core.annotation.MergedAnnotation[]"
+    },
+    {
+      "type": "org.springframework.core.env.PropertySource"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.data.core.CustomCollections$EclipseCollections"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.data.core.CustomCollections$VavrCollections"
+    },
+    {
+      "type": "org.springframework.data.core.CustomCollections.EclipseCollections"
+    },
+    {
+      "type": "org.springframework.data.core.CustomCollections.VavrCollections"
+    },
+    {
+      "type": "org.springframework.data.core.PropertyPath"
+    },
+    {
+      "type": "org.springframework.data.core.TypeInformation"
+    },
+    {
+      "type": "org.springframework.data.geo.GeoJacksonModule"
+    },
+    {
+      "type": "org.springframework.data.jpa.repository.aot.AotRepositoryFragmentSupport"
+    },
+    {
+      "type": "org.springframework.data.jpa.repository.query.DeclaredQuery"
+    },
+    {
+      "type": "org.springframework.data.jpa.repository.query.QueryEnhancerFactory"
+    },
+    {
+      "type": "org.springframework.data.jpa.repository.query.QueryEnhancerSelector"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.data.jpa.repository.query.QueryEnhancerSelector$DefaultQueryEnhancerSelector"
+    },
+    {
+      "type": "org.springframework.data.jpa.repository.support.JpaRepositoryFragmentsContributor"
+    },
+    {
+      "type": "org.springframework.data.repository.core.RepositoryMetadata"
+    },
+    {
+      "type": "org.springframework.data.repository.core.support.RepositoryFactoryBeanSupport$RepositoryFragmentsFunction"
+    },
+    {
+      "type": "org.springframework.data.web.config.SpringDataJackson3Configuration"
+    },
+    {
+      "type": "org.springframework.data.web.config.SpringDataJackson3Configuration$PageModule"
+    },
+    {
+      "type": "org.springframework.data.web.config.SpringDataJackson3Modules"
+    },
+    {
+      "type": "org.springframework.http.converter.HttpMessageConverters"
+    },
+    {
+      "type": "org.springframework.http.converter.HttpMessageConverters$ClientBuilder"
+    },
+    {
+      "type": "org.springframework.http.converter.HttpMessageConverters$ServerBuilder"
+    },
+    {
+      "type": "org.springframework.http.converter.json.JacksonJsonHttpMessageConverter"
+    },
+    {
+      "type": "org.springframework.http.server.observation.DefaultServerRequestObservationConvention"
+    },
+    {
+      "type": "org.springframework.http.server.observation.OpenTelemetryServerRequestObservationConvention"
+    },
+    {
+      "type": "org.springframework.orm.jpa.EntityManagerFactoryUtils"
+    },
+    {
+      "type": "org.springframework.orm.jpa.EntityManagerHolder"
+    },
+    {
+      "type": "org.springframework.orm.jpa.hibernate.HibernateExceptionTranslator"
+    },
+    {
+      "methods": [
+        {
+          "name": "excludeUnlistedClasses",
+          "parameterTypes": []
+        },
+        {
+          "name": "getJarFileUrls",
+          "parameterTypes": []
+        },
+        {
+          "name": "getJtaDataSource",
+          "parameterTypes": []
+        },
+        {
+          "name": "getManagedClassNames",
+          "parameterTypes": []
+        },
+        {
+          "name": "getManagedPackages",
+          "parameterTypes": []
+        },
+        {
+          "name": "getMappingFileNames",
+          "parameterTypes": []
+        },
+        {
+          "name": "getNonJtaDataSource",
+          "parameterTypes": []
+        },
+        {
+          "name": "getPersistenceUnitName",
+          "parameterTypes": []
+        },
+        {
+          "name": "getPersistenceUnitRootUrl",
+          "parameterTypes": []
+        },
+        {
+          "name": "getProperties",
+          "parameterTypes": []
+        },
+        {
+          "name": "getSharedCacheMode",
+          "parameterTypes": []
+        },
+        {
+          "name": "getTransactionType",
+          "parameterTypes": []
+        },
+        {
+          "name": "getValidationMode",
+          "parameterTypes": []
+        },
+        {
+          "name": "setPersistenceProviderPackageName",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ],
+      "type": "org.springframework.orm.jpa.persistenceunit.MutablePersistenceUnitInfo"
+    },
+    {
+      "methods": [
+        {
+          "name": "addTransformer",
+          "parameterTypes": [
+            "jakarta.persistence.spi.ClassTransformer"
+          ]
+        },
+        {
+          "name": "getClassLoader",
+          "parameterTypes": []
+        },
+        {
+          "name": "getNewTempClassLoader",
+          "parameterTypes": []
+        },
+        {
+          "name": "getQualifierAnnotationNames",
+          "parameterTypes": []
+        },
+        {
+          "name": "getScopeAnnotationName",
+          "parameterTypes": []
+        }
+      ],
+      "type": "org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo"
+    },
+    {
+      "type": "org.springframework.transaction.TransactionExecution"
+    },
+    {
+      "type": "org.springframework.transaction.interceptor.TransactionInterceptor$1"
+    },
+    {
+      "type": "org.springframework.web.accept.ApiVersionHolder"
+    },
+    {
+      "type": "org.springframework.web.accept.ApiVersionStrategy"
+    },
+    {
+      "type": "org.springframework.web.accept.ApiVersionStrategyEditor"
+    },
+    {
+      "type": "org.springframework.web.cors.PreFlightRequestHandler"
+    },
+    {
+      "type": "org.springframework.web.filter.ForwardedHeaderFilter"
+    },
+    {
+      "type": "org.springframework.web.servlet.HandlerMappingEditor"
+    },
+    {
+      "type": "org.springframework.web.servlet.config.annotation.ApiVersionConfigurer"
+    },
+    {
+      "type": "org.springframework.web.servlet.config.annotation.ProblemDetailsConfigurer"
+    },
+    {
+      "type": "org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping$HttpHeadQueryHandler"
+    },
+    {
+      "type": "org.wildfly.transaction.client.ContextTransactionManager"
+    },
+    {
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ],
+      "type": "sun.net.www.protocol.https.Handler"
+    },
+    {
+      "type": "tools.jackson.core.Base64Variant"
+    },
+    {
+      "type": "tools.jackson.core.ErrorReportConfiguration"
+    },
+    {
+      "type": "tools.jackson.core.FormatSchema"
+    },
+    {
+      "type": "tools.jackson.core.JacksonException"
+    },
+    {
+      "type": "tools.jackson.core.JsonEncoding"
+    },
+    {
+      "type": "tools.jackson.core.JsonGenerator"
+    },
+    {
+      "type": "tools.jackson.core.JsonParser"
+    },
+    {
+      "type": "tools.jackson.core.JsonToken"
+    },
+    {
+      "type": "tools.jackson.core.ObjectReadContext"
+    },
+    {
+      "type": "tools.jackson.core.ObjectWriteContext"
+    },
+    {
+      "type": "tools.jackson.core.PrettyPrinter"
+    },
+    {
+      "type": "tools.jackson.core.StreamReadConstraints"
+    },
+    {
+      "type": "tools.jackson.core.StreamReadFeature"
+    },
+    {
+      "type": "tools.jackson.core.StreamWriteConstraints"
+    },
+    {
+      "type": "tools.jackson.core.StreamWriteFeature"
+    },
+    {
+      "type": "tools.jackson.core.TSFBuilder"
+    },
+    {
+      "type": "tools.jackson.core.TokenStreamFactory"
+    },
+    {
+      "type": "tools.jackson.core.TokenStreamFactory$Feature"
+    },
+    {
+      "type": "tools.jackson.core.TreeCodec"
+    },
+    {
+      "type": "tools.jackson.core.TreeNode"
+    },
+    {
+      "type": "tools.jackson.core.Version"
+    },
+    {
+      "type": "tools.jackson.core.Versioned"
+    },
+    {
+      "type": "tools.jackson.core.base.DecorableTSFactory"
+    },
+    {
+      "type": "tools.jackson.core.base.DecorableTSFactory$DecorableTSFBuilder"
+    },
+    {
+      "type": "tools.jackson.core.base.TextualTSFactory"
+    },
+    {
+      "type": "tools.jackson.core.io.CharacterEscapes"
+    },
+    {
+      "type": "tools.jackson.core.io.ContentReference"
+    },
+    {
+      "type": "tools.jackson.core.io.IOContext"
+    },
+    {
+      "type": "tools.jackson.core.io.InputDecorator"
+    },
+    {
+      "type": "tools.jackson.core.io.OutputDecorator"
+    },
+    {
+      "type": "tools.jackson.core.json.JsonFactory"
+    },
+    {
+      "type": "tools.jackson.core.json.JsonFactoryBuilder"
+    },
+    {
+      "type": "tools.jackson.core.json.JsonReadFeature"
+    },
+    {
+      "type": "tools.jackson.core.json.JsonWriteFeature"
+    },
+    {
+      "type": "tools.jackson.core.sym.PropertyNameMatcher"
+    },
+    {
+      "type": "tools.jackson.core.type.ResolvedType"
+    },
+    {
+      "type": "tools.jackson.core.type.TypeReference"
+    },
+    {
+      "type": "tools.jackson.core.util.BufferRecycler"
+    },
+    {
+      "type": "tools.jackson.core.util.RecyclerPool"
+    },
+    {
+      "type": "tools.jackson.core.util.RecyclerPool$WithPool"
+    },
+    {
+      "type": "tools.jackson.core.util.Snapshottable"
+    },
+    {
+      "type": "tools.jackson.databind.AbstractTypeResolver"
+    },
+    {
+      "type": "tools.jackson.databind.AnnotationIntrospector"
+    },
+    {
+      "type": "tools.jackson.databind.DefaultTyping"
+    },
+    {
+      "type": "tools.jackson.databind.DeserializationConfig"
+    },
+    {
+      "type": "tools.jackson.databind.DeserializationContext"
+    },
+    {
+      "type": "tools.jackson.databind.DeserializationFeature"
+    },
+    {
+      "type": "tools.jackson.databind.EnumNamingStrategy"
+    },
+    {
+      "type": "tools.jackson.databind.InjectableValues"
+    },
+    {
+      "type": "tools.jackson.databind.JacksonModule"
+    },
+    {
+      "type": "tools.jackson.databind.JacksonModule$SetupContext"
+    },
+    {
+      "type": "tools.jackson.databind.JavaType"
+    },
+    {
+      "type": "tools.jackson.databind.JsonNode"
+    },
+    {
+      "type": "tools.jackson.databind.KeyDeserializer"
+    },
+    {
+      "type": "tools.jackson.databind.MapperFeature"
+    },
+    {
+      "type": "tools.jackson.databind.MappingIterator"
+    },
+    {
+      "type": "tools.jackson.databind.ObjectMapper"
+    },
+    {
+      "type": "tools.jackson.databind.ObjectReader"
+    },
+    {
+      "type": "tools.jackson.databind.ObjectWriter"
+    },
+    {
+      "type": "tools.jackson.databind.PropertyNamingStrategy"
+    },
+    {
+      "type": "tools.jackson.databind.SerializationConfig"
+    },
+    {
+      "type": "tools.jackson.databind.SerializationFeature"
+    },
+    {
+      "type": "tools.jackson.databind.ValueDeserializer"
+    },
+    {
+      "type": "tools.jackson.databind.ValueSerializer"
+    },
+    {
+      "type": "tools.jackson.databind.cfg.BaseSettings"
+    },
+    {
+      "type": "tools.jackson.databind.cfg.CacheProvider"
+    },
+    {
+      "type": "tools.jackson.databind.cfg.CoercionConfigs"
+    },
+    {
+      "type": "tools.jackson.databind.cfg.ConfigOverrides"
+    },
+    {
+      "type": "tools.jackson.databind.cfg.ConstructorDetector"
+    },
+    {
+      "type": "tools.jackson.databind.cfg.ContextAttributes"
+    },
+    {
+      "type": "tools.jackson.databind.cfg.DatatypeFeature"
+    },
+    {
+      "type": "tools.jackson.databind.cfg.DatatypeFeatures"
+    },
+    {
+      "type": "tools.jackson.databind.cfg.DeserializationContexts"
+    },
+    {
+      "type": "tools.jackson.databind.cfg.HandlerInstantiator"
+    },
+    {
+      "type": "tools.jackson.databind.cfg.MapperBuilder"
+    },
+    {
+      "type": "tools.jackson.databind.cfg.MapperBuilderState"
+    },
+    {
+      "type": "tools.jackson.databind.cfg.ModuleContextBase"
+    },
+    {
+      "type": "tools.jackson.databind.cfg.SerializationContexts"
+    },
+    {
+      "type": "tools.jackson.databind.deser.DeserializationContextExt"
+    },
+    {
+      "type": "tools.jackson.databind.deser.DeserializationProblemHandler"
+    },
+    {
+      "type": "tools.jackson.databind.deser.DeserializerFactory"
+    },
+    {
+      "type": "tools.jackson.databind.deser.Deserializers[]"
+    },
+    {
+      "type": "tools.jackson.databind.deser.KeyDeserializers[]"
+    },
+    {
+      "type": "tools.jackson.databind.deser.ValueDeserializerModifier"
+    },
+    {
+      "type": "tools.jackson.databind.deser.ValueDeserializerModifier[]"
+    },
+    {
+      "type": "tools.jackson.databind.deser.ValueInstantiator"
+    },
+    {
+      "type": "tools.jackson.databind.deser.ValueInstantiators[]"
+    },
+    {
+      "type": "tools.jackson.databind.introspect.AccessorNamingStrategy$Provider"
+    },
+    {
+      "type": "tools.jackson.databind.introspect.ClassIntrospector"
+    },
+    {
+      "type": "tools.jackson.databind.introspect.MixInHandler"
+    },
+    {
+      "type": "tools.jackson.databind.introspect.MixInResolver"
+    },
+    {
+      "type": "tools.jackson.databind.introspect.VisibilityChecker"
+    },
+    {
+      "type": "tools.jackson.databind.json.JsonMapper"
+    },
+    {
+      "type": "tools.jackson.databind.json.JsonMapper$Builder"
+    },
+    {
+      "type": "tools.jackson.databind.jsonFormatVisitors.JsonFormatVisitorWrapper"
+    },
+    {
+      "type": "tools.jackson.databind.jsontype.NamedType"
+    },
+    {
+      "type": "tools.jackson.databind.jsontype.PolymorphicTypeValidator"
+    },
+    {
+      "type": "tools.jackson.databind.jsontype.SubtypeResolver"
+    },
+    {
+      "type": "tools.jackson.databind.jsontype.TypeResolverBuilder"
+    },
+    {
+      "type": "tools.jackson.databind.jsontype.TypeResolverProvider"
+    },
+    {
+      "type": "tools.jackson.databind.module.SimpleAbstractTypeResolver"
+    },
+    {
+      "type": "tools.jackson.databind.module.SimpleDeserializers"
+    },
+    {
+      "type": "tools.jackson.databind.module.SimpleKeyDeserializers"
+    },
+    {
+      "type": "tools.jackson.databind.module.SimpleModule"
+    },
+    {
+      "type": "tools.jackson.databind.module.SimpleSerializers"
+    },
+    {
+      "type": "tools.jackson.databind.module.SimpleValueInstantiators"
+    },
+    {
+      "type": "tools.jackson.databind.node.ArrayNode"
+    },
+    {
+      "type": "tools.jackson.databind.node.JsonNodeFactory"
+    },
+    {
+      "type": "tools.jackson.databind.node.ObjectNode"
+    },
+    {
+      "type": "tools.jackson.databind.ser.FilterProvider"
+    },
+    {
+      "type": "tools.jackson.databind.ser.SerializationContextExt"
+    },
+    {
+      "type": "tools.jackson.databind.ser.SerializerFactory"
+    },
+    {
+      "type": "tools.jackson.databind.ser.Serializers[]"
+    },
+    {
+      "type": "tools.jackson.databind.ser.ValueSerializerModifier"
+    },
+    {
+      "type": "tools.jackson.databind.ser.ValueSerializerModifier[]"
+    },
+    {
+      "type": "tools.jackson.databind.type.LogicalType"
+    },
+    {
+      "type": "tools.jackson.databind.type.TypeFactory"
+    },
+    {
+      "type": "tools.jackson.databind.type.TypeModifier"
+    },
+    {
+      "type": "tools.jackson.databind.util.LinkedNode"
+    },
+    {
+      "type": "tools.jackson.databind.util.RootNameLookup"
+    },
+    {
+      "type": "tools.jackson.databind.util.TokenBuffer"
+    },
+    {
+      "type": "tools.jackson.dataformat.cbor.CBORMapper"
+    },
+    {
+      "type": "tools.jackson.dataformat.smile.SmileMapper"
+    },
+    {
+      "type": "tools.jackson.dataformat.xml.XmlMapper"
+    },
+    {
+      "type": "tools.jackson.dataformat.yaml.YAMLFactory"
+    },
+    {
+      "type": "tools.jackson.dataformat.yaml.YAMLMapper"
+    },
+    {
+      "type": {
+        "proxy": [
+          "com.bloxbean.cardano.yaci.store.core.storage.impl.StoreStateRepository",
+          "org.springframework.data.repository.Repository",
+          "org.springframework.transaction.interceptor.TransactionalProxy",
+          "org.springframework.aop.framework.Advised",
+          "org.springframework.core.DecoratingProxy"
+        ]
+      }
+    },
+    {
+      "type": {
+        "proxy": [
+          "org.hibernate.query.hql.spi.SqmQueryImplementor",
+          "org.hibernate.query.sqm.spi.InterpretationsKeySource",
+          "org.hibernate.query.spi.DomainQueryExecutionContext",
+          "org.hibernate.query.SelectionQuery",
+          "org.hibernate.query.CommonQueryContract"
+        ]
+      }
+    },
+    {
+      "type": {
+        "proxy": [
+          "org.springframework.orm.jpa.persistenceunit.SmartPersistenceUnitInfo"
+        ]
+      }
+    },
+    {
+      "type": {
+        "lambda": {
+          "declaringClass": "com.bloxbean.cardano.yaci.store.starter.core.YaciStoreAutoConfiguration",
+          "interfaces": [
+            "org.springframework.boot.jooq.autoconfigure.DefaultConfigurationCustomizer"
+          ]
+        }
+      }
+    },
+    {
+      "type": {
+        "lambda": {
+          "declaringClass": "org.cardanofoundation.tools.adahandle.resolver.config.NativeImageConfig",
+          "interfaces": [
+            "org.springframework.boot.flyway.autoconfigure.FlywayConfigurationCustomizer"
+          ]
+        }
+      }
+    },
+    {
+      "type": {
+        "lambda": {
+          "declaringClass": "org.cardanofoundation.tools.adahandle.resolver.config.OpenApiConfig",
+          "interfaces": [
+            "org.springdoc.core.customizers.OpenApiCustomizer"
+          ]
+        }
+      }
+    },
+    {
+      "type": {
+        "lambda": {
+          "declaringClass": "org.springdoc.webmvc.core.configuration.SpringDocWebMvcConfiguration",
+          "interfaces": [
+            "org.springframework.beans.factory.SmartInitializingSingleton"
+          ]
+        }
+      }
+    },
+    {
+      "type": {
+        "lambda": {
+          "declaringClass": "org.springframework.boot.actuate.autoconfigure.endpoint.jackson.Jackson2EndpointAutoConfiguration",
+          "interfaces": [
+            "org.springframework.boot.actuate.endpoint.jackson.EndpointJackson2ObjectMapper"
+          ]
+        }
+      }
+    },
+    {
+      "type": {
+        "lambda": {
+          "declaringClass": "org.springframework.boot.actuate.autoconfigure.endpoint.jackson.JacksonEndpointAutoConfiguration",
+          "interfaces": [
+            "org.springframework.boot.actuate.endpoint.jackson.EndpointJsonMapper"
+          ]
+        }
+      }
+    },
+    {
+      "type": {
+        "lambda": {
+          "declaringClass": "org.springframework.boot.data.autoconfigure.web.DataWebAutoConfiguration",
+          "interfaces": [
+            "org.springframework.data.web.config.PageableHandlerMethodArgumentResolverCustomizer"
+          ]
+        }
+      }
+    },
+    {
+      "type": {
+        "lambda": {
+          "declaringClass": "org.springframework.boot.data.autoconfigure.web.DataWebAutoConfiguration",
+          "interfaces": [
+            "org.springframework.data.web.config.SortHandlerMethodArgumentResolverCustomizer"
+          ]
+        }
+      }
+    },
+    {
+      "type": {
+        "lambda": {
+          "declaringClass": "org.springframework.boot.jdbc.autoconfigure.DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration",
+          "interfaces": [
+            "org.springframework.boot.jdbc.metadata.DataSourcePoolMetadataProvider"
+          ]
+        }
+      }
+    },
+    {
+      "type": {
+        "lambda": {
+          "declaringClass": "org.springframework.boot.micrometer.observation.autoconfigure.ObservationHandlerGroup",
+          "interfaces": [
+            "org.springframework.boot.micrometer.observation.autoconfigure.ObservationHandlerGroup"
+          ]
+        }
+      }
+    },
+    {
+      "type": {
+        "lambda": {
+          "declaringClass": "org.springframework.boot.servlet.autoconfigure.actuate.web.ServletManagementContextAutoConfiguration",
+          "interfaces": [
+            "org.springframework.boot.servlet.autoconfigure.actuate.web.ManagementServletContext"
           ]
         }
       }
@@ -18223,6 +24569,102 @@
     },
     {
       "bundle": "org.apache.tomcat.websocket.server.LocalStrings"
+    },
+    {
+      "glob": "META-INF/build-info.properties"
+    },
+    {
+      "glob": "META-INF/resources/webjars/swagger-ui/5.36.0/index.html"
+    },
+    {
+      "glob": "META-INF/resources/webjars/swagger-ui/5.36.0/swagger-initializer.js"
+    },
+    {
+      "glob": "META-INF/resources/webjars/swagger-ui/5.36.0/swagger-ui-bundle.js"
+    },
+    {
+      "glob": "META-INF/services/org.apache.commons.logging.LogFactory"
+    },
+    {
+      "glob": "META-INF/services/org.apache.logging.log4j.util.PropertySource"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.boot.registry.selector.spi.NamedStrategyContributor"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.engine.extension.spi.ExtensionIntegration"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.engine.jdbc.batch.spi.BatchBuilder"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.engine.jdbc.mutation.spi.MutationExecutorService"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.engine.transaction.jta.platform.spi.JtaPlatformProvider"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.event.monitor.spi.EventMonitor"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.models.spi.ModelsContextProvider"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.stat.spi.StatisticsFactory"
+    },
+    {
+      "glob": "META-INF/services/tools.jackson.databind.JacksonModule"
+    },
+    {
+      "glob": "com/bloxbean/cardano/yaci/store/core/storage/impl/model/StoreStateEntity.class"
+    },
+    {
+      "glob": "commons-logging.properties"
+    },
+    {
+      "glob": "db/migration/adahandle/V3__history_burns.sql"
+    },
+    {
+      "glob": "db/store/h2/V0_000_3__store_state.sql"
+    },
+    {
+      "glob": "db/store/h2/V0_200_2__add_tx_index_to_address_utxo.sql"
+    },
+    {
+      "glob": "db/store/h2/V0_200_3__address_utxo_unspent.sql"
+    },
+    {
+      "glob": "git.properties"
+    },
+    {
+      "glob": "jakarta/servlet/LocalStrings_en_US.properties"
+    },
+    {
+      "glob": "jakarta/servlet/http/LocalStrings_en_US.properties"
+    },
+    {
+      "glob": "log4j2.StatusLogger.properties"
+    },
+    {
+      "glob": "log4j2.component.properties"
+    },
+    {
+      "glob": "log4j2.system.properties"
+    },
+    {
+      "glob": "org/apache/naming/LocalStrings_en_US.properties"
+    },
+    {
+      "glob": "org/apache/tomcat/util/collections/LocalStrings.properties"
+    },
+    {
+      "glob": "org/hibernate/bytecode/enhance/internal/bytebuddy/CodeTemplates$SetPersistenceInfo.class"
+    },
+    {
+      "glob": "org/springframework/data/jpa/repository/aot/AotRepositoryFragmentSupport.class"
+    },
+    {
+      "bundle": "org.apache.tomcat.util.collections.LocalStrings"
     }
   ]
 }
