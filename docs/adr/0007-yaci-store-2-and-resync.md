@@ -19,7 +19,7 @@ release had a parser bug on mainnet block 14,053,493. Yaci Store 2.x is maintain
 ## Consequences
 
 - Upgrading operators drop their database and resync: about 7 to 12 hours on mainnet.
-- Spring Boot 4 has to wait for a Yaci Store release that supports it.
+- Spring Boot 4 has to wait for a Yaci Store release that supports it (done in [ADR 13](0013-spring-boot-4.md)).
 - Every release is tested with a full mainnet sync and the regression suite ([ADR 9](0009-testing-strategy.md)).
 
 ## References

@@ -18,6 +18,7 @@ rules work with are described in [ADA Handle tokens and datums](../handle-datums
 | [10](0010-keep-jpa-writes.md) | Keep JPA for the indexer's writes: batched upserts didn't make the sync faster | Accepted |
 | [11](0011-apply-changes-at-commit.md) | Apply handle changes at Yaci Store's CommitEvent, in chain order | Accepted |
 | [12](0012-sync-status-headers.md) | Every API response says how current its data is, in X-Sync-* headers | Accepted |
+| [13](0013-spring-boot-4.md) | Spring Boot 4, with Yaci Store 3.0.0-beta6 | Accepted |
 
 Guidelines shared by the Cardano Foundation's Java services, such as native image builds, testing layers, observability,
 packaging, CI and releases (including release candidates `X.Y.Z-rcN`), live in the Cardano Foundation's internal

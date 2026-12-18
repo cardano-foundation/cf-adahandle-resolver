@@ -21,7 +21,8 @@ import java.util.List;
 public class AdaHandleStorage extends UtxoStorageImpl {
 
     public AdaHandleStorage(UtxoRepository utxoRepository, TxInputRepository spentOutputRepository, DSLContext dsl, UtxoCache utxoCache, PlatformTransactionManager transactionManager) {
-        super(utxoRepository, spentOutputRepository, dsl, utxoCache, transactionManager);
+        // No UnspentUtxoTable: nothing is written to address_utxo, so address_utxo_unspent is never kept either.
+        super(utxoRepository, spentOutputRepository, dsl, utxoCache, transactionManager, null);
     }
 
     @Override

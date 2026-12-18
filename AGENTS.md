@@ -37,12 +37,12 @@ docker compose up                             # resolver + PostgreSQL
 
 ## Conventions
 
-- Java 25, Spring Boot 3.5. Constructor injection with Lombok `@RequiredArgsConstructor`; `@Autowired` only on the
-  constructor Spring should use when a class has more than one.
+- Java 25, Spring Boot 4.2 ([ADR 13](docs/adr/0013-spring-boot-4.md)). Constructor injection with Lombok
+  `@RequiredArgsConstructor`; `@Autowired` only on the constructor Spring should use when a class has more than one.
 - Nullness: anything that can be `null` is annotated `@Nullable` from JSpecify (`org.jspecify.annotations`).
   Collections are empty, not `null`.
 - Prefer explicit types over `var`.
-- Tests: JUnit 5, Mockito, Awaitility for asynchronous behaviour (no `Thread.sleep`). Integration tests are `*IT`
+- Tests: JUnit 6, Mockito, Awaitility for asynchronous behaviour (no `Thread.sleep`). Integration tests are `*IT`
   classes run by failsafe and skipped unless `-DskipITs=false`.
 - A new reflective or resource dependency needs a hint in `config/NativeImageConfig.java`; the weekly native build
   (`.github/workflows/native-image.yaml`) catches what is missed.

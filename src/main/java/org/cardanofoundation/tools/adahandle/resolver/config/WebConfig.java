@@ -1,8 +1,11 @@
 package org.cardanofoundation.tools.adahandle.resolver.config;
 
+import com.bloxbean.cardano.yaci.store.common.config.Jackson2WebMvc;
 import lombok.RequiredArgsConstructor;
 import org.cardanofoundation.tools.adahandle.resolver.sync.SyncStatusHeaders;
+import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.http.converter.HttpMessageConverters;
 import org.springframework.scheduling.annotation.EnableScheduling;
 import org.springframework.web.servlet.config.annotation.CorsRegistry;
 import org.springframework.web.servlet.config.annotation.EnableWebMvc;
@@ -16,6 +19,18 @@ import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
 public class WebConfig implements WebMvcConfigurer {
 
     private final SyncStatusHeaders syncStatusHeaders;
+    private final ApplicationContext applicationContext;
+
+    /**
+     * JSON with Jackson 2, as before Spring Boot 4. {@code @EnableWebMvc} turns off Spring Boot's MVC configuration and
+     * with it {@code spring.http.converters.preferred-json-mapper=jackson2}, which Yaci Store sets. Spring Framework 7
+     * would then use Jackson 3, which ignores the Jackson 2 annotations on Yaci Store's models: /api/v1/sync/status
+     * would lose its snake_case names. It would also sort the resolver's fields and write error timestamps as text.
+     */
+    @Override
+    public void configureMessageConverters(HttpMessageConverters.ServerBuilder builder) {
+        Jackson2WebMvc.useJackson2(builder, applicationContext);
+    }
 
     @Override
     public void addCorsMappings(CorsRegistry registry) {

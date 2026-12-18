@@ -3,7 +3,7 @@
 #
 #   .github/scripts/native-smoke-test.sh <image> <api|postgres|sync>
 #
-#   api       H2 in memory, indexer off: the REST endpoints answer.
+#   api       H2 in memory, indexer off: the REST endpoints answer, the sync does not start and the probes pass.
 #   postgres  PostgreSQL at localhost:5432 (user/password/db: adahandle), indexer off: all
 #             Flyway migrations are applied, including those of every yaci-store jar.
 #   sync      H2, indexer on: syncs mainnet for SYNC_SECONDS and checks the cursor advanced.
@@ -44,6 +44,21 @@ expect_status() {
   [[ "$actual" == "$expected" ]]
 }
 
+# Waits up to 60 s for a path to answer with the expected status.
+wait_for_status() {
+  local path="$1" expected="$2" actual
+  for _ in $(seq 1 60); do
+    actual=$(curl -s -o /dev/null -w '%{http_code}' "http://localhost:$PORT$path")
+    if [[ "$actual" == "$expected" ]]; then
+      echo "  $path -> $actual"
+      return 0
+    fi
+    sleep 1
+  done
+  echo "  $path -> $actual after 60s (expected $expected)" >&2
+  return 1
+}
+
 finish() {
   local rc=$?
   echo "--- container log (tail) ---"
@@ -71,6 +86,17 @@ case "$MODE" in
     # Yaci Store's plugin monitoring API is off (store.plugins.api-enabled: false). In a native image Spring decides at
     # build time whether its controller exists, so check the image, not just the JVM tests.
     expect_status /api/v1/admin/plugins 404
+    # disable-indexer: the sync must not start. Yaci Store leaves out its sync starter with a bean condition, which a
+    # native image fixes at build time; SyncAutoStartGuard checks the property at runtime. Readiness turns UP only
+    # after the ApplicationReadyEvent listeners return, and a sync that started would hold one of them.
+    wait_for_status /actuator/health/readiness 200
+    expect_status /actuator/health/liveness 200
+    expect_status /actuator/health/startup 200
+    if docker logs "$NAME" 2>&1 | grep -E 'Start Block(Range)?Sync'; then
+      echo "the sync started with disable-indexer" >&2
+      false
+    fi
+    docker logs "$NAME" 2>&1 | grep -F 'Sync not started: store.sync-auto-start is false'
     ;;
   postgres)
     run -e SPRING_ACTIVE_PROFILES=mainnet,postgres,disable-indexer \
@@ -79,9 +105,9 @@ case "$MODE" in
     expect_status /apidocs 200
     expect_status '/api/v1/addresses/by-ada-handle/$nobody' 404
     # yaci-store-core and yaci-store-utxo both ship db/store/postgresql, plus ours: all of them must run, and ours
-    # last. Yaci Store 3.0.0-beta5 has 4: V0_000_1, V0_000_2 (core), V0_200_1, V0_200_2 (utxo). Update the count
+    # last. Yaci Store 3.0.0-beta6-rc1 has 6: V0_000_1..3 (core), V0_200_1..3 (utxo). Update the count
     # when a Yaci Store upgrade adds one.
-    yaci_store_migrations=4
+    yaci_store_migrations=6
     ours=(src/main/resources/db/migration/adahandle/V*__*.sql)
     latest=$(printf '%s\n' "${ours[@]##*/V}" | cut -d_ -f1 | sort -n | tail -1)
     expected="Successfully applied $((yaci_store_migrations + ${#ours[@]})) migrations to schema \"public\", now at version v$latest\b"
