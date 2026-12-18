@@ -3,6 +3,9 @@
 # JVM (in AOT mode, as the native image runs it) with the native-image agent:
 #   1. API only (H2, indexer off), hitting every endpoint;
 #   2. a short mainnet sync (H2), covering yaci networking, block parsing and the handle processor.
+# The trace is merged into the existing file: entries are added, none are removed, because a short trace does not
+# reach every code path (other eras, other networks) that earlier traces recorded. Types that no longer exist are
+# ignored by native-image.
 #
 # Run with JAVA_HOME pointing at GraalVM for JDK 25, from the repository root:
 #   .github/scripts/native-trace-metadata.sh [sync-seconds]
@@ -19,7 +22,8 @@ trap 'rm -rf "$WORK"' EXIT
 
 "$JAVA_HOME/bin/java" -version 2>&1 | grep -q GraalVM || { echo "JAVA_HOME must be GraalVM" >&2; exit 1; }
 
-./mvnw -B -q -Pnative -DskipTests clean package
+# The AOT-processed jar only; the native compile is not needed for tracing.
+./mvnw -B -q -Pnative -DskipTests -DskipNativeBuild=true clean package
 JAR=$(ls target/cf-adahandle-resolver-*.jar | grep -v original | head -1)
 mkdir -p "$WORK/agent"
 
@@ -66,10 +70,35 @@ def drop(entry):
     text = json.dumps(entry)
     return 'org.hibernate.bytecode' in text and ('bytebuddy' in text.lower() or 'META-INF/services' in text)
 
-metadata = json.load(open(sys.argv[1]))
-for key, entries in metadata.items():
-    if isinstance(entries, list):
-        metadata[key] = [e for e in entries if not drop(e)]
+def key(entry):
+    return json.dumps({k: v for k, v in entry.items() if k not in ('methods', 'fields')}, sort_keys=True)
+
+traced = json.load(open(sys.argv[1]))
+try:
+    metadata = json.load(open(sys.argv[2]))
+except FileNotFoundError:
+    metadata = {}
+# Merge: keep the existing entries in their order, add the traced methods and fields to them, append new entries.
+for name, entries in traced.items():
+    if not isinstance(entries, list):
+        metadata.setdefault(name, entries)
+        continue
+    existing = metadata.setdefault(name, [])
+    by_key = {key(e): e for e in existing}
+    for entry in entries:
+        if drop(entry):
+            continue
+        current = by_key.get(key(entry))
+        if current is None:
+            existing.append(entry)
+            by_key[key(entry)] = entry
+            continue
+        for member in ('methods', 'fields'):
+            if member not in entry:
+                continue
+            have = {json.dumps(m, sort_keys=True) for m in current.get(member, [])}
+            current.setdefault(member, []).extend(
+                m for m in entry[member] if json.dumps(m, sort_keys=True) not in have)
 with open(sys.argv[2], 'w') as f:
     json.dump(metadata, f, indent=2, sort_keys=True)
     f.write('\n')
